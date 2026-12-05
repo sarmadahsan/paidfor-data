@@ -1,29 +1,49 @@
 {
-  "generated_at": "2026-12-05T12:13:27.059Z",
+  "generated_at": "2026-12-05T13:49:13.187Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "domain": "mr-river8.makar52nn2016.workers.dev",
   "seller_id": 3241,
-  "failures_total": 17,
-  "shown": 17,
+  "failures_total": 18,
+  "shown": 18,
   "window": {
     "size": 50,
-    "calls": 33,
-    "failures": 17,
-    "failure_rate": 0.5151515151515151,
-    "wilson_low": 0.35218375332643687,
-    "wilson_high": 0.6749595800367185,
+    "calls": 34,
+    "failures": 18,
+    "failure_rate": 0.5294117647058824,
+    "wilson_low": 0.36736712863069904,
+    "wilson_high": 0.6854849563344647,
     "by_type": {
-      "non_delivery": 16,
+      "non_delivery": 17,
       "overcharge": 1,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-10-31T00:36:38.890Z",
-    "last_ts": "2026-11-24T19:25:45.382Z",
-    "last_failure_ts": "2026-11-24T19:25:45.382Z"
+    "last_ts": "2026-12-05T13:28:35.634Z",
+    "last_failure_ts": "2026-12-05T13:28:35.634Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-05T13:28:35.634Z",
+      "resource": "https://mr-river8.makar52nn2016.workers.dev/api/crypto-price",
+      "method": "GET",
+      "quote_usdc": "0.010000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 400,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x4723827564d68144eabc40dfad71251e8a61e18db4dcb0562099a6a495b98495",
+      "basescan_url": "https://basescan.org/tx/0x4723827564d68144eabc40dfad71251e8a61e18db4dcb0562099a6a495b98495"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
