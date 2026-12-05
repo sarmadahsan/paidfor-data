@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-26T07:31:24.630Z",
+  "generated_at": "2026-12-05T00:12:37.244Z",
   "network": "eip155:8453",
-  "git_commit": "91f21a964ca1a86bdb66d745f8c1ccecc2ff3974",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "summary": {
     "duplicate": {
       "intents": 10,
@@ -1275,6 +1275,6 @@
   ],
   "verification": {
     "usdc_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-    "how": "For a call, read the transfer in each settlement's tx_hash: its from is the authorizer. authorizationState(authorizer, signed_nonce) on the USDC contract is true once the authorization settled. Two settlements on one intent with two different signed nonces are two signatures by the client; the same nonce on two transactions cannot settle twice. The tables' settlements column counts distinct tx_hash per intent."
+    "how": "For a call, read the transaction in each settlement's tx_hash: the AuthorizationUsed(authorizer, nonce) event in it with nonce equal to the call's signed_nonce is followed at the next log index by the USDC Transfer from that authorizer to the call's pay-to for the call's value. That pair, matched by log position, is the proof of settlement; a transaction can carry two authorizations from one payer, so the sender alone does not say which transfer is this call's. authorizationState(authorizer, signed_nonce) on the USDC contract is only a first check: it turns true once the nonce was consumed, by a settlement or by a cancellation (AuthorizationCanceled), and never turns back, so false proves no settlement and true alone does not prove one. Two settlements on one intent with two different signed nonces are two signatures by the client; one nonce cannot be used twice. The tables' settlements column counts distinct tx_hash per intent."
   }
 }
