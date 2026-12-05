@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-05T17:12:48.582Z",
+  "generated_at": "2026-12-05T18:33:03.047Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "domain": "mr-river7.makar52nn2016.workers.dev",
   "seller_id": 3238,
-  "failures_total": 37,
+  "failures_total": 38,
   "shown": 25,
   "window": {
     "size": 50,
-    "calls": 44,
-    "failures": 37,
-    "failure_rate": 0.8409090909090909,
-    "wilson_low": 0.7063379481520559,
-    "wilson_high": 0.9207332303092001,
+    "calls": 45,
+    "failures": 38,
+    "failure_rate": 0.8444444444444444,
+    "wilson_low": 0.7121609100670803,
+    "wilson_high": 0.922545765573838,
     "by_type": {
       "non_delivery": 11,
-      "overcharge": 26,
+      "overcharge": 27,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-10-31T00:36:33.096Z",
-    "last_ts": "2026-12-05T13:28:30.349Z",
-    "last_failure_ts": "2026-12-05T13:28:30.349Z"
+    "last_ts": "2026-12-05T18:31:35.239Z",
+    "last_failure_ts": "2026-12-05T18:31:35.239Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-05T18:31:35.239Z",
+      "resource": "https://mr-river7.makar52nn2016.workers.dev/api/bounties",
+      "method": "GET",
+      "quote_usdc": "0.100000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x5a1e4e609be56cd871dec00ab9d7c7258f1c0db6d407ea791ef1c24a9321abe9",
+      "basescan_url": "https://basescan.org/tx/0x5a1e4e609be56cd871dec00ab9d7c7258f1c0db6d407ea791ef1c24a9321abe9"
+    },
     {
       "correction": null,
       "outcome": "overcharge",
@@ -393,21 +408,6 @@
       ],
       "settlement_tx_hash": "0x77b2930e71e7a3f28c1043273f7b9104e605ad798b3160746669c6cbe1c86e73",
       "basescan_url": "https://basescan.org/tx/0x77b2930e71e7a3f28c1043273f7b9104e605ad798b3160746669c6cbe1c86e73"
-    },
-    {
-      "correction": null,
-      "outcome": "overcharge",
-      "source": "audit_demand",
-      "timestamp": "2026-11-06T13:17:04.611Z",
-      "resource": "https://mr-river7.makar52nn2016.workers.dev/api/bounties",
-      "method": "GET",
-      "quote_usdc": "0.100000",
-      "reference_price_usdc": "0.001000",
-      "reference_source": "bazaar",
-      "http_status": 200,
-      "validator_failures": [],
-      "settlement_tx_hash": "0x4cff83b99f4b67d0c93c6969e3e2471350ad08f6de6891596379de4ed1ccd1a9",
-      "basescan_url": "https://basescan.org/tx/0x4cff83b99f4b67d0c93c6969e3e2471350ad08f6de6891596379de4ed1ccd1a9"
     }
   ],
   "corrections_total": 0,
