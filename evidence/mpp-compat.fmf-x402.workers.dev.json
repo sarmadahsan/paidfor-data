@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-06T19:03:30.301Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "mpp-compat.fmf-x402.workers.dev",
+  "seller_id": 4536,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 1,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-05T13:27:33.252Z",
+    "last_ts": "2026-12-06T18:56:41.340Z",
+    "last_failure_ts": "2026-12-05T13:27:33.252Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-05T13:27:33.252Z",
+      "resource": "https://mpp-compat.fmf-x402.workers.dev/openweather/geocode",
+      "method": "GET",
+      "quote_usdc": "0.001006",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x15339cbd79544fc8821854b7801734132125761ca312029a5ab4e8cf1eade18c",
+      "basescan_url": "https://basescan.org/tx/0x15339cbd79544fc8821854b7801734132125761ca312029a5ab4e8cf1eade18c"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-06T19:03:30.301Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "shoe-count.fmf-x402.workers.dev",
+  "seller_id": 4589,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 1,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-05T18:29:31.280Z",
+    "last_ts": "2026-12-06T18:57:02.653Z",
+    "last_failure_ts": "2026-12-05T18:29:31.280Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-05T18:29:31.280Z",
+      "resource": "https://shoe-count.fmf-x402.workers.dev/v1/count",
+      "method": "GET",
+      "quote_usdc": "0.001250",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x9e42f7f3c51d09442fec8f57f7541fa33976fdec2939b5d3973d2ce11a018072",
+      "basescan_url": "https://basescan.org/tx/0x9e42f7f3c51d09442fec8f57f7541fa33976fdec2939b5d3973d2ce11a018072"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
