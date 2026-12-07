@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-07T00:54:04.410Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "lorcana-sim.fmf-x402.workers.dev",
+  "seller_id": 5092,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 1,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-06T01:33:36.148Z",
+    "last_ts": "2026-12-07T00:43:47.942Z",
+    "last_failure_ts": "2026-12-06T01:33:36.148Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-06T01:33:36.148Z",
+      "resource": "https://lorcana-sim.fmf-x402.workers.dev/mpp/lorcana/ink-odds",
+      "method": "GET",
+      "quote_usdc": "0.001250",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xbb10323152b3d484023fc4b037f8f7c007935400fb8931d97ea8af3bbfe60e42",
+      "basescan_url": "https://basescan.org/tx/0xbb10323152b3d484023fc4b037f8f7c007935400fb8931d97ea8af3bbfe60e42"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
