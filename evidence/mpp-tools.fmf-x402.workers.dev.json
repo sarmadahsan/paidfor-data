@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-07T14:10:54.365Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "mpp-tools.fmf-x402.workers.dev",
+  "seller_id": 4575,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 1,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-06T01:34:26.563Z",
+    "last_ts": "2026-12-07T12:43:45.974Z",
+    "last_failure_ts": "2026-12-06T01:34:26.563Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-06T01:34:26.563Z",
+      "resource": "https://mpp-tools.fmf-x402.workers.dev/mpp/domain/available",
+      "method": "POST",
+      "quote_usdc": "0.001250",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xff91fbef0f2966961a21095747b4d362e717cdb1f1868ae58902c685920e927e",
+      "basescan_url": "https://basescan.org/tx/0xff91fbef0f2966961a21095747b4d362e717cdb1f1868ae58902c685920e927e"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
