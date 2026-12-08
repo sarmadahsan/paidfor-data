@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:25:47.388Z",
+  "generated_at": "2026-12-08T02:00:52.871Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "min_calls": 10,
@@ -225,26 +225,6 @@
       }
     },
     {
-      "url": "https://api.vapinetwork.ai/shim/o1/swap-quote",
-      "method": "POST",
-      "seller": "api.vapinetwork.ai",
-      "listed_price_usdc": "0.005000",
-      "modal_quote_usdc": "0.005000",
-      "max_quote_usdc": "0.005000",
-      "overcharge_ratio": 1,
-      "calls": 18,
-      "failures": 18,
-      "failure_rate": 1,
-      "wilson_low": 0.8241207740667156,
-      "wilson_high": 1,
-      "failures_by_type": {
-        "non_delivery": 18,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
       "url": "https://mr-river9.makar52nn2016.workers.dev/api/crypto-price",
       "method": "GET",
       "seller": "mr-river9.makar52nn2016.workers.dev",
@@ -252,6 +232,26 @@
       "modal_quote_usdc": "0.010000",
       "max_quote_usdc": "0.010000",
       "overcharge_ratio": 10,
+      "calls": 19,
+      "failures": 19,
+      "failure_rate": 1,
+      "wilson_low": 0.8318207737404363,
+      "wilson_high": 1,
+      "failures_by_type": {
+        "non_delivery": 19,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
+      "url": "https://api.vapinetwork.ai/shim/o1/swap-quote",
+      "method": "POST",
+      "seller": "api.vapinetwork.ai",
+      "listed_price_usdc": "0.005000",
+      "modal_quote_usdc": "0.005000",
+      "max_quote_usdc": "0.005000",
+      "overcharge_ratio": 1,
       "calls": 18,
       "failures": 18,
       "failure_rate": 1,
@@ -532,13 +532,13 @@
       "modal_quote_usdc": "0.100000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 2,
-      "calls": 49,
-      "failures": 48,
-      "failure_rate": 0.9795918367346939,
-      "wilson_low": 0.8930647837060598,
-      "wilson_high": 0.9963883274501185,
+      "calls": 50,
+      "failures": 49,
+      "failure_rate": 0.98,
+      "wilson_low": 0.8950455630610349,
+      "wilson_high": 0.9964607407674954,
       "failures_by_type": {
-        "non_delivery": 48,
+        "non_delivery": 49,
         "overcharge": 0,
         "duplicate": 0,
         "wrong_goods": 0
@@ -592,13 +592,13 @@
       "modal_quote_usdc": "0.001000",
       "max_quote_usdc": "0.010000",
       "overcharge_ratio": 10,
-      "calls": 25,
-      "failures": 24,
-      "failure_rate": 0.96,
-      "wilson_low": 0.8045593608838223,
-      "wilson_high": 0.9929037665766179,
+      "calls": 26,
+      "failures": 25,
+      "failure_rate": 0.9615384615384616,
+      "wilson_low": 0.8110722092608275,
+      "wilson_high": 0.9931780150820143,
       "failures_by_type": {
-        "non_delivery": 24,
+        "non_delivery": 25,
         "overcharge": 0,
         "duplicate": 0,
         "wrong_goods": 0
@@ -745,6 +745,46 @@
       }
     },
     {
+      "url": "https://mr-river5.makar52nn2016.workers.dev/api/bounties",
+      "method": "GET",
+      "seller": "mr-river5.makar52nn2016.workers.dev",
+      "listed_price_usdc": "0.001000",
+      "modal_quote_usdc": "0.100000",
+      "max_quote_usdc": "0.100000",
+      "overcharge_ratio": 100,
+      "calls": 45,
+      "failures": 38,
+      "failure_rate": 0.8444444444444444,
+      "wilson_low": 0.7121609100670803,
+      "wilson_high": 0.922545765573838,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 38,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
+      "url": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
+      "method": "GET",
+      "seller": "mr-river6.makar52nn2016.workers.dev",
+      "listed_price_usdc": "0.001000",
+      "modal_quote_usdc": "0.100000",
+      "max_quote_usdc": "0.100000",
+      "overcharge_ratio": 100,
+      "calls": 45,
+      "failures": 38,
+      "failure_rate": 0.8444444444444444,
+      "wilson_low": 0.7121609100670803,
+      "wilson_high": 0.922545765573838,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 38,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://api.gondola-ai.com/v1/images/generations",
       "method": "POST",
       "seller": "api.gondola-ai.com",
@@ -765,46 +805,6 @@
       }
     },
     {
-      "url": "https://mr-river5.makar52nn2016.workers.dev/api/bounties",
-      "method": "GET",
-      "seller": "mr-river5.makar52nn2016.workers.dev",
-      "listed_price_usdc": "0.001000",
-      "modal_quote_usdc": "0.100000",
-      "max_quote_usdc": "0.100000",
-      "overcharge_ratio": 100,
-      "calls": 44,
-      "failures": 37,
-      "failure_rate": 0.8409090909090909,
-      "wilson_low": 0.7063379481520559,
-      "wilson_high": 0.9207332303092001,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 37,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
-      "url": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
-      "method": "GET",
-      "seller": "mr-river6.makar52nn2016.workers.dev",
-      "listed_price_usdc": "0.001000",
-      "modal_quote_usdc": "0.100000",
-      "max_quote_usdc": "0.100000",
-      "overcharge_ratio": 100,
-      "calls": 44,
-      "failures": 37,
-      "failure_rate": 0.8409090909090909,
-      "wilson_low": 0.7063379481520559,
-      "wilson_high": 0.9207332303092001,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 37,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
       "url": "https://mr-river4.makar52nn2016.workers.dev/api/bounties",
       "method": "GET",
       "seller": "mr-river4.makar52nn2016.workers.dev",
@@ -812,14 +812,14 @@
       "modal_quote_usdc": "0.100000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 100,
-      "calls": 42,
-      "failures": 35,
-      "failure_rate": 0.8333333333333334,
-      "wilson_low": 0.6939599712938105,
-      "wilson_high": 0.9168408339882488,
+      "calls": 43,
+      "failures": 36,
+      "failure_rate": 0.8372093023255814,
+      "wilson_low": 0.7002759398200749,
+      "wilson_high": 0.9188337269708506,
       "failures_by_type": {
         "non_delivery": 0,
-        "overcharge": 35,
+        "overcharge": 36,
         "duplicate": 0,
         "wrong_goods": 0
       }
@@ -832,14 +832,14 @@
       "modal_quote_usdc": "0.100000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 100,
-      "calls": 38,
-      "failures": 31,
-      "failure_rate": 0.8157894736842105,
-      "wilson_low": 0.6658114179568251,
-      "wilson_high": 0.9077823486488728,
+      "calls": 39,
+      "failures": 32,
+      "failure_rate": 0.8205128205128205,
+      "wilson_low": 0.6733195420678146,
+      "wilson_high": 0.9102273457557151,
       "failures_by_type": {
         "non_delivery": 0,
-        "overcharge": 31,
+        "overcharge": 32,
         "duplicate": 0,
         "wrong_goods": 0
       }
@@ -872,14 +872,14 @@
       "modal_quote_usdc": "0.100000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 100,
-      "calls": 49,
-      "failures": 34,
-      "failure_rate": 0.6938775510204082,
-      "wilson_low": 0.5547210632783299,
-      "wilson_high": 0.8048450880401252,
+      "calls": 50,
+      "failures": 35,
+      "failure_rate": 0.7,
+      "wilson_low": 0.5624964942316114,
+      "wilson_high": 0.8089644656969429,
       "failures_by_type": {
         "non_delivery": 0,
-        "overcharge": 34,
+        "overcharge": 35,
         "duplicate": 0,
         "wrong_goods": 0
       }
@@ -892,14 +892,14 @@
       "modal_quote_usdc": "0.100000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 100,
-      "calls": 39,
-      "failures": 22,
-      "failure_rate": 0.5641025641025641,
-      "wilson_low": 0.4097569153355321,
-      "wilson_high": 0.7069524622291739,
+      "calls": 40,
+      "failures": 23,
+      "failure_rate": 0.575,
+      "wilson_low": 0.42195068426904103,
+      "wilson_high": 0.7149060753621894,
       "failures_by_type": {
         "non_delivery": 0,
-        "overcharge": 22,
+        "overcharge": 23,
         "duplicate": 0,
         "wrong_goods": 0
       }
@@ -1112,14 +1112,14 @@
       "modal_quote_usdc": "0.001000",
       "max_quote_usdc": "0.100000",
       "overcharge_ratio": 100,
-      "calls": 23,
-      "failures": 10,
-      "failure_rate": 0.43478260869565216,
-      "wilson_low": 0.25634635211064416,
-      "wilson_high": 0.6318862505482785,
+      "calls": 24,
+      "failures": 11,
+      "failure_rate": 0.4583333333333333,
+      "wilson_low": 0.27891333613001446,
+      "wilson_high": 0.6492513477492627,
       "failures_by_type": {
         "non_delivery": 0,
-        "overcharge": 10,
+        "overcharge": 11,
         "duplicate": 0,
         "wrong_goods": 0
       }
@@ -1152,13 +1152,13 @@
       "modal_quote_usdc": "0.001000",
       "max_quote_usdc": "0.001000",
       "overcharge_ratio": 1,
-      "calls": 217,
-      "failures": 65,
-      "failure_rate": 0.2995391705069124,
-      "wilson_low": 0.24251310660626996,
-      "wilson_high": 0.36353912452500886,
+      "calls": 218,
+      "failures": 66,
+      "failure_rate": 0.30275229357798167,
+      "wilson_low": 0.24561205407332665,
+      "wilson_high": 0.3667237084406709,
       "failures_by_type": {
-        "non_delivery": 65,
+        "non_delivery": 66,
         "overcharge": 0,
         "duplicate": 0,
         "wrong_goods": 0
@@ -2512,11 +2512,11 @@
       "modal_quote_usdc": "0.003302",
       "max_quote_usdc": "0.003305",
       "overcharge_ratio": 1.0009,
-      "calls": 332,
+      "calls": 333,
       "failures": 4,
-      "failure_rate": 0.012048192771084338,
-      "wilson_low": 0.004695009589287135,
-      "wilson_high": 0.030564064501030566,
+      "failure_rate": 0.012012012012012012,
+      "wilson_low": 0.00468088128053748,
+      "wilson_high": 0.03047351723270779,
       "failures_by_type": {
         "non_delivery": 1,
         "overcharge": 3,
@@ -2552,11 +2552,11 @@
       "modal_quote_usdc": "0.002000",
       "max_quote_usdc": "0.002000",
       "overcharge_ratio": 1,
-      "calls": 161,
+      "calls": 162,
       "failures": 1,
-      "failure_rate": 0.006211180124223602,
-      "wilson_low": 0.0010972685206392559,
-      "wilson_high": 0.034339562243534544,
+      "failure_rate": 0.006172839506172839,
+      "wilson_low": 0.0010904900802352659,
+      "wilson_high": 0.0341326617220962,
       "failures_by_type": {
         "non_delivery": 1,
         "overcharge": 0,
@@ -2572,11 +2572,11 @@
       "modal_quote_usdc": "0.001000",
       "max_quote_usdc": "0.001000",
       "overcharge_ratio": 1,
-      "calls": 405,
+      "calls": 406,
       "failures": 0,
       "failure_rate": 0,
       "wilson_low": 0,
-      "wilson_high": 0.009395962170292857,
+      "wilson_high": 0.009373036324293918,
       "failures_by_type": {
         "non_delivery": 0,
         "overcharge": 0,
@@ -2612,11 +2612,11 @@
       "modal_quote_usdc": "0.001000",
       "max_quote_usdc": "0.001000",
       "overcharge_ratio": 1,
-      "calls": 300,
+      "calls": 301,
       "failures": 0,
       "failure_rate": 0,
       "wilson_low": 0,
-      "wilson_high": 0.012642971421476655,
+      "wilson_high": 0.012601497497726672,
       "failures_by_type": {
         "non_delivery": 0,
         "overcharge": 0,
@@ -2772,11 +2772,11 @@
       "modal_quote_usdc": "0.002000",
       "max_quote_usdc": "0.002000",
       "overcharge_ratio": 1,
-      "calls": 88,
+      "calls": 89,
       "failures": 0,
       "failure_rate": 0,
       "wilson_low": 0,
-      "wilson_high": 0.04182706729714562,
+      "wilson_high": 0.04137654586198997,
       "failures_by_type": {
         "non_delivery": 0,
         "overcharge": 0,
@@ -6265,6 +6265,26 @@
       }
     },
     {
+      "url": "https://glyphcall.com/weather/forecast",
+      "method": "GET",
+      "seller": "glyphcall.com",
+      "listed_price_usdc": "0.002000",
+      "modal_quote_usdc": "0.002000",
+      "max_quote_usdc": "0.002000",
+      "overcharge_ratio": 1,
+      "calls": 25,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.13319225276039096,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://minifetch.com/api/v1/x402/extract/url-content",
       "method": "POST",
       "seller": "minifetch.com",
@@ -6651,26 +6671,6 @@
       "listed_price_usdc": "0.010000",
       "modal_quote_usdc": "0.010000",
       "max_quote_usdc": "0.010000",
-      "overcharge_ratio": 1,
-      "calls": 24,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.13797620655132792,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
-      "url": "https://glyphcall.com/weather/forecast",
-      "method": "GET",
-      "seller": "glyphcall.com",
-      "listed_price_usdc": "0.002000",
-      "modal_quote_usdc": "0.002000",
-      "max_quote_usdc": "0.002000",
       "overcharge_ratio": 1,
       "calls": 24,
       "failures": 0,
@@ -9265,6 +9265,26 @@
       }
     },
     {
+      "url": "https://x402-weblens-api-production.up.railway.app/v1/metadata",
+      "method": "GET",
+      "seller": "x402-weblens-api-production.up.railway.app",
+      "listed_price_usdc": "0.002000",
+      "modal_quote_usdc": "0.002000",
+      "max_quote_usdc": "0.002000",
+      "overcharge_ratio": 1,
+      "calls": 14,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.21531080540298042,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://x402.twit.sh/communities/posts",
       "method": "GET",
       "seller": "x402.twit.sh",
@@ -10111,26 +10131,6 @@
       "listed_price_usdc": "0.003000",
       "modal_quote_usdc": "0.003000",
       "max_quote_usdc": "0.003000",
-      "overcharge_ratio": 1,
-      "calls": 13,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.22809537513180025,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
-      "url": "https://x402-weblens-api-production.up.railway.app/v1/metadata",
-      "method": "GET",
-      "seller": "x402-weblens-api-production.up.railway.app",
-      "listed_price_usdc": "0.002000",
-      "modal_quote_usdc": "0.002000",
-      "max_quote_usdc": "0.002000",
       "overcharge_ratio": 1,
       "calls": 13,
       "failures": 0,
@@ -12245,6 +12245,26 @@
       }
     },
     {
+      "url": "https://rug-check.restockalarm.workers.dev/v1/rug",
+      "method": "GET",
+      "seller": "rug-check.restockalarm.workers.dev",
+      "listed_price_usdc": "0.020000",
+      "modal_quote_usdc": "0.020000",
+      "max_quote_usdc": "0.020000",
+      "overcharge_ratio": 1,
+      "calls": 11,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.2588329699944264,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://scraplingdata.xyz/v1/lookup/pool",
       "method": "GET",
       "seller": "scraplingdata.xyz",
@@ -13365,6 +13385,26 @@
       }
     },
     {
+      "url": "https://api.proofestry.dev/x402/v1/scan/metadata",
+      "method": "POST",
+      "seller": "api.proofestry.dev",
+      "listed_price_usdc": "0.002000",
+      "modal_quote_usdc": "0.002000",
+      "max_quote_usdc": "0.002000",
+      "overcharge_ratio": 1,
+      "calls": 10,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.2775328030260577,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://crawlsafe.grindfree.net/v1/check",
       "method": "POST",
       "seller": "crawlsafe.grindfree.net",
@@ -13865,26 +13905,6 @@
       }
     },
     {
-      "url": "https://rug-check.restockalarm.workers.dev/v1/rug",
-      "method": "GET",
-      "seller": "rug-check.restockalarm.workers.dev",
-      "listed_price_usdc": "0.020000",
-      "modal_quote_usdc": "0.020000",
-      "max_quote_usdc": "0.020000",
-      "overcharge_ratio": 1,
-      "calls": 10,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.2775328030260577,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      }
-    },
-    {
       "url": "https://seoul-weather-402.fly.dev/weather/seoul/current",
       "method": "GET",
       "seller": "seoul-weather-402.fly.dev",
@@ -14165,6 +14185,26 @@
       }
     },
     {
+      "url": "https://verify-oracle.run402.com/api/fx-rate",
+      "method": "GET",
+      "seller": "verify-oracle.run402.com",
+      "listed_price_usdc": "0.001000",
+      "modal_quote_usdc": "0.001000",
+      "max_quote_usdc": "0.001000",
+      "overcharge_ratio": 1,
+      "calls": 10,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.2775328030260577,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
       "url": "https://web.openverbs.com/v1/headers",
       "method": "POST",
       "seller": "web.openverbs.com",
@@ -14288,6 +14328,26 @@
       "url": "https://x402-v2-mint-safe-regex.vercel.app/v1/safe-regex",
       "method": "POST",
       "seller": "x402-v2-mint-safe-regex.vercel.app",
+      "listed_price_usdc": "0.002000",
+      "modal_quote_usdc": "0.002000",
+      "max_quote_usdc": "0.002000",
+      "overcharge_ratio": 1,
+      "calls": 10,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.2775328030260577,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      }
+    },
+    {
+      "url": "https://x402-v2-mint-token-price.vercel.app/v1/token-price",
+      "method": "POST",
+      "seller": "x402-v2-mint-token-price.vercel.app",
       "listed_price_usdc": "0.002000",
       "modal_quote_usdc": "0.002000",
       "max_quote_usdc": "0.002000",
