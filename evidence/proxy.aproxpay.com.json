@@ -1,0 +1,130 @@
+{
+  "generated_at": "2026-12-09T19:59:48.663Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "proxy.aproxpay.com",
+  "seller_id": 198,
+  "failures_total": 5,
+  "shown": 5,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 5,
+    "failure_rate": 1,
+    "wilson_low": 0.5655175313406071,
+    "wilson_high": 1,
+    "by_type": {
+      "non_delivery": 5,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-08T13:56:43.477Z",
+    "last_ts": "2026-12-09T19:54:23.322Z",
+    "last_failure_ts": "2026-12-09T19:54:23.322Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-09T19:54:23.322Z",
+      "resource": "https://proxy.aproxpay.com/v1/proxy",
+      "method": "POST",
+      "quote_usdc": "0.003000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0x4aab42bc3719b1269bca92ec2a311170467d509b605c2c4d7b514a62fae9cd8d",
+      "basescan_url": "https://basescan.org/tx/0x4aab42bc3719b1269bca92ec2a311170467d509b605c2c4d7b514a62fae9cd8d"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-09T12:40:18.758Z",
+      "resource": "https://proxy.aproxpay.com/v1/proxy",
+      "method": "POST",
+      "quote_usdc": "0.003000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0x974814aa08252ea3235fb543b4fbf56b35691db9e5f5531a885d6b7c711f5a99",
+      "basescan_url": "https://basescan.org/tx/0x974814aa08252ea3235fb543b4fbf56b35691db9e5f5531a885d6b7c711f5a99"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-09T06:45:57.679Z",
+      "resource": "https://proxy.aproxpay.com/v1/proxy",
+      "method": "POST",
+      "quote_usdc": "0.003000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0x1fe55e272f6f76d37a53d1af0ca6bb6ab2b51e73b48ff3c648fcf6affadff95b",
+      "basescan_url": "https://basescan.org/tx/0x1fe55e272f6f76d37a53d1af0ca6bb6ab2b51e73b48ff3c648fcf6affadff95b"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-09T01:09:23.965Z",
+      "resource": "https://proxy.aproxpay.com/v1/proxy",
+      "method": "POST",
+      "quote_usdc": "0.003000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0xd02c612bf9041af601cc46fff34662be391be25005785194edcdd8c60846fc3a",
+      "basescan_url": "https://basescan.org/tx/0xd02c612bf9041af601cc46fff34662be391be25005785194edcdd8c60846fc3a"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-08T13:56:43.477Z",
+      "resource": "https://proxy.aproxpay.com/v1/proxy",
+      "method": "POST",
+      "quote_usdc": "0.003000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0xef4395bf85709c037d968ebc0e8f9a354a917a027d736f63d322dd0caee1dc65",
+      "basescan_url": "https://basescan.org/tx/0xef4395bf85709c037d968ebc0e8f9a354a917a027d736f63d322dd0caee1dc65"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
