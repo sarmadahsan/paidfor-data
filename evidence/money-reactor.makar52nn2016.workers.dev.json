@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T05:13:28.502Z",
+  "generated_at": "2026-12-09T06:50:01.286Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "domain": "money-reactor.makar52nn2016.workers.dev",
   "seller_id": 1566,
-  "failures_total": 226,
+  "failures_total": 227,
   "shown": 25,
   "window": {
     "size": 50,
@@ -19,11 +19,31 @@
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-11-20T13:25:59.639Z",
-    "last_ts": "2026-12-09T01:10:54.527Z",
-    "last_failure_ts": "2026-12-09T01:10:54.527Z"
+    "first_ts": "2026-11-20T19:34:49.511Z",
+    "last_ts": "2026-12-09T06:47:32.270Z",
+    "last_failure_ts": "2026-12-09T06:47:32.270Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-09T06:47:32.270Z",
+      "resource": "https://money-reactor.makar52nn2016.workers.dev/api/ai-sentiment",
+      "method": "GET",
+      "quote_usdc": "0.100000",
+      "reference_price_usdc": "0.050000",
+      "reference_source": "bazaar",
+      "http_status": 400,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x5bf354e288b436267bccf8d3e6af2d25048e055967c95ca1cc029746b8efefae",
+      "basescan_url": "https://basescan.org/tx/0x5bf354e288b436267bccf8d3e6af2d25048e055967c95ca1cc029746b8efefae"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
@@ -503,26 +523,6 @@
       ],
       "settlement_tx_hash": "0xcca3e58e6398247e39af20880532b7c2db0cf7717d833b0c3faf299fb9739d36",
       "basescan_url": "https://basescan.org/tx/0xcca3e58e6398247e39af20880532b7c2db0cf7717d833b0c3faf299fb9739d36"
-    },
-    {
-      "correction": null,
-      "outcome": "non_delivery",
-      "source": "buy",
-      "timestamp": "2026-11-23T01:40:26.137Z",
-      "resource": "https://money-reactor.makar52nn2016.workers.dev/api/base64",
-      "method": "GET",
-      "quote_usdc": "0.020000",
-      "reference_price_usdc": "0.002000",
-      "reference_source": "bazaar",
-      "http_status": 400,
-      "validator_failures": [
-        {
-          "validator": "http_status",
-          "reason": "non_2xx_status"
-        }
-      ],
-      "settlement_tx_hash": "0xd3626156af7fe381857f7d6f56d4b10355f1b1b96fbd09d0f45275197fee9301",
-      "basescan_url": "https://basescan.org/tx/0xd3626156af7fe381857f7d6f56d4b10355f1b1b96fbd09d0f45275197fee9301"
     }
   ],
   "corrections_total": 0,
