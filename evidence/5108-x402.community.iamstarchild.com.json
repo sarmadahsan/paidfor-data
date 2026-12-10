@@ -1,29 +1,129 @@
 {
-  "generated_at": "2026-12-10T14:13:30.557Z",
+  "generated_at": "2026-12-10T16:24:31.375Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "domain": "5108-x402.community.iamstarchild.com",
   "seller_id": 865,
-  "failures_total": 15,
-  "shown": 15,
+  "failures_total": 20,
+  "shown": 20,
   "window": {
     "size": 50,
-    "calls": 25,
-    "failures": 15,
-    "failure_rate": 0.6,
-    "wilson_low": 0.4073945721749423,
-    "wilson_high": 0.7659669772729794,
+    "calls": 35,
+    "failures": 20,
+    "failure_rate": 0.5714285714285714,
+    "wilson_low": 0.4085741102297311,
+    "wilson_high": 0.7201543192373643,
     "by_type": {
-      "non_delivery": 15,
+      "non_delivery": 20,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-25T13:27:12.847Z",
-    "last_ts": "2026-12-08T14:29:45.215Z",
-    "last_failure_ts": "2026-12-08T14:29:42.579Z"
+    "last_ts": "2026-12-10T15:05:11.902Z",
+    "last_failure_ts": "2026-12-10T15:04:17.989Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T15:04:17.989Z",
+      "resource": "https://5108-x402.community.iamstarchild.com/bazaar/crypto/price",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 401,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x533cceb1fb6ed0e2140705c6c948c751598887c6e70f2f70c22e663ac7a93f5d",
+      "basescan_url": "https://basescan.org/tx/0x533cceb1fb6ed0e2140705c6c948c751598887c6e70f2f70c22e663ac7a93f5d"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T15:01:39.839Z",
+      "resource": "https://5108-x402.community.iamstarchild.com/bazaar/crypto/price",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 401,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x575b8aef18b12a27ad43b21a89322a05d4dc5433d37bb00267620431d8007583",
+      "basescan_url": "https://basescan.org/tx/0x575b8aef18b12a27ad43b21a89322a05d4dc5433d37bb00267620431d8007583"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:59:33.618Z",
+      "resource": "https://5108-x402.community.iamstarchild.com/bazaar/crypto/price",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 401,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xba1adf2fc30d800ba06ab6b42bdf7e15923735f0712f30e7a7ceda84f6069df6",
+      "basescan_url": "https://basescan.org/tx/0xba1adf2fc30d800ba06ab6b42bdf7e15923735f0712f30e7a7ceda84f6069df6"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:58:33.352Z",
+      "resource": "https://5108-x402.community.iamstarchild.com/bazaar/crypto/price",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 401,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x7f6f7a69645f425f4e492221eafcdd95f8c47e0e7747efdeb7fb28a9087d0d6c",
+      "basescan_url": "https://basescan.org/tx/0x7f6f7a69645f425f4e492221eafcdd95f8c47e0e7747efdeb7fb28a9087d0d6c"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:57:33.406Z",
+      "resource": "https://5108-x402.community.iamstarchild.com/bazaar/crypto/price",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 401,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x43e31f1da183a10be2ef6bbbf66e6714484e1d14e82a01112a35d62e42624b60",
+      "basescan_url": "https://basescan.org/tx/0x43e31f1da183a10be2ef6bbbf66e6714484e1d14e82a01112a35d62e42624b60"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",

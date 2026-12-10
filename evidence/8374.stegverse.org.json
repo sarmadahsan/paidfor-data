@@ -1,29 +1,209 @@
 {
-  "generated_at": "2026-12-10T14:13:30.557Z",
+  "generated_at": "2026-12-10T16:24:31.375Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "domain": "8374.stegverse.org",
   "seller_id": 4850,
-  "failures_total": 6,
-  "shown": 6,
+  "failures_total": 15,
+  "shown": 15,
   "window": {
     "size": 50,
-    "calls": 6,
-    "failures": 6,
+    "calls": 15,
+    "failures": 15,
     "failure_rate": 1,
-    "wilson_low": 0.6096657083436265,
+    "wilson_low": 0.7961166964035129,
     "wilson_high": 1,
     "by_type": {
-      "non_delivery": 6,
+      "non_delivery": 15,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-12-06T13:38:00.597Z",
-    "last_ts": "2026-12-08T21:02:48.214Z",
-    "last_failure_ts": "2026-12-08T21:02:48.214Z"
+    "last_ts": "2026-12-10T14:40:09.219Z",
+    "last_failure_ts": "2026-12-10T14:40:09.219Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:40:09.219Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002701",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x14f2b37fe7714e20ef7f74ed5631d132956f3de9f52eb118f4e81cfe62698844",
+      "basescan_url": "https://basescan.org/tx/0x14f2b37fe7714e20ef7f74ed5631d132956f3de9f52eb118f4e81cfe62698844"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:39:08.914Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002689",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xd02882875777a2490f4b532eac1f94c996066d9f7030f9d426713d6a63c8b864",
+      "basescan_url": "https://basescan.org/tx/0xd02882875777a2490f4b532eac1f94c996066d9f7030f9d426713d6a63c8b864"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:38:08.912Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002695",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xe4a3c3ce456e2a529b09d5bdea297c6c5795d3f81a711b9a77d9bd33e88cb979",
+      "basescan_url": "https://basescan.org/tx/0xe4a3c3ce456e2a529b09d5bdea297c6c5795d3f81a711b9a77d9bd33e88cb979"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:37:08.900Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002713",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x2c12028939b8d327e42764446b0b1bcc68bd04b5a425c9617bacea3deb252a26",
+      "basescan_url": "https://basescan.org/tx/0x2c12028939b8d327e42764446b0b1bcc68bd04b5a425c9617bacea3deb252a26"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:36:08.948Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002668",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xa5a96bce69f787e239f13136f1a1fef60b3645c085b74a51c81652036128d923",
+      "basescan_url": "https://basescan.org/tx/0xa5a96bce69f787e239f13136f1a1fef60b3645c085b74a51c81652036128d923"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:35:09.224Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002600",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xa7d3844c8266abb84798e049a2b3484e8704a059db312f0b001adfcca8dae901",
+      "basescan_url": "https://basescan.org/tx/0xa7d3844c8266abb84798e049a2b3484e8704a059db312f0b001adfcca8dae901"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:34:09.516Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002584",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xe735466cede319d87fb2c2d692da84faf59117c889f2ece301d4dff14b6a6938",
+      "basescan_url": "https://basescan.org/tx/0xe735466cede319d87fb2c2d692da84faf59117c889f2ece301d4dff14b6a6938"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:33:12.258Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002536",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xcd8efe4081b994b5a08446ad05c1ad5cd3b39528a9e4bcf0544bd0d707a57ec4",
+      "basescan_url": "https://basescan.org/tx/0xcd8efe4081b994b5a08446ad05c1ad5cd3b39528a9e4bcf0544bd0d707a57ec4"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-10T14:32:10.432Z",
+      "resource": "https://8374.stegverse.org/crossing",
+      "method": "POST",
+      "quote_usdc": "0.002478",
+      "reference_price_usdc": "0.002108",
+      "reference_source": "bazaar",
+      "http_status": 422,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x77e68093b989a6b0a5f7c19309432c8aba24e2690c9f4b02dcfa694a9174d919",
+      "basescan_url": "https://basescan.org/tx/0x77e68093b989a6b0a5f7c19309432c8aba24e2690c9f4b02dcfa694a9174d919"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
