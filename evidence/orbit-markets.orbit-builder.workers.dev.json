@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-11T08:02:42.478Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "orbit-markets.orbit-builder.workers.dev",
+  "seller_id": 5273,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-10T08:15:51.813Z",
+    "last_ts": "2026-12-11T07:56:13.183Z",
+    "last_failure_ts": "2026-12-10T08:15:51.813Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-10T08:15:51.813Z",
+      "resource": "https://orbit-markets.orbit-builder.workers.dev/v1/prices",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "empty_body"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0x28622999805820eadc519aced9f69ff49d1a074068ae91ef942e9d6345b64ae9",
+      "basescan_url": "https://basescan.org/tx/0x28622999805820eadc519aced9f69ff49d1a074068ae91ef942e9d6345b64ae9"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
