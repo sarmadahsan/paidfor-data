@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:08:59.212Z",
+  "generated_at": "2026-12-11T01:00:42.006Z",
   "network": "eip155:8453",
   "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
   "min_calls": 30,
@@ -275,13 +275,13 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 247,
-      "failures": 230,
-      "failure_rate": 0.9311740890688259,
-      "wilson_low": 0.8925541348610867,
-      "wilson_high": 0.956587793071953,
+      "denominator_calls": 248,
+      "failures": 231,
+      "failure_rate": 0.9314516129032258,
+      "wilson_low": 0.8929762957341445,
+      "wilson_high": 0.9567646522043267,
       "failures_by_type": {
-        "non_delivery": 229,
+        "non_delivery": 230,
         "overcharge": 1,
         "duplicate": 0,
         "wrong_goods": 0
@@ -291,9 +291,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.979632772720259,
+      "dollar_weighted_rate": 0.979788700045934,
       "median_quote_usdc": "0.020000",
-      "last_seen": "2026-12-10T22:03:30.722Z",
+      "last_seen": "2026-12-11T00:55:53.193Z",
       "onchain_inflow_30d_usdc": "2.264000",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -314,7 +314,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 246,
+        "buy": 247,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 10,
@@ -335,15 +335,87 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T01:35:06.386Z",
-        "last_ts": "2026-12-10T21:52:09.573Z",
-        "last_failure_ts": "2026-12-10T21:52:09.573Z"
+        "first_ts": "2026-11-21T01:35:27.209Z",
+        "last_ts": "2026-12-11T00:55:53.193Z",
+        "last_failure_ts": "2026-12-11T00:55:53.193Z"
       },
       "source": "discovery"
     },
     {
       "seller_id": 3234,
       "domain": "mr-river5.makar52nn2016.workers.dev",
+      "canonical_domain": "makar52nn2016.workers.dev",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 80,
+      "failures": 73,
+      "failure_rate": 0.9125,
+      "wilson_low": 0.830232044111386,
+      "wilson_high": 0.9569679984528041,
+      "failures_by_type": {
+        "non_delivery": 15,
+        "overcharge": 58,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0.998657460682777,
+      "median_quote_usdc": "0.100000",
+      "last_seen": "2026-12-11T00:55:58.424Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x1524a3cbe09a9a0fd9b2c4124a9d1c52ccd31a52",
+        "0x33ff9d4e08818141b0c88dfac00dee9c7b01b803",
+        "0xcb7a729840872818568ee97b16bf42108cf810a0",
+        "0xf47b7e5912fd4218ac4c992cdc6fae04e1ff512e"
+      ],
+      "bazaar_listing_count": 3,
+      "audit_purchases": 80,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 80,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 62,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 80,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-30T18:55:00.387Z",
+      "first_buy_at": "2026-10-31T00:36:23.409Z",
+      "window": {
+        "size": 50,
+        "calls": 50,
+        "failures": 50,
+        "failure_rate": 1,
+        "wilson_low": 0.9286523998213857,
+        "wilson_high": 1,
+        "by_type": {
+          "non_delivery": 3,
+          "overcharge": 47,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-07T13:23:28.880Z",
+        "last_ts": "2026-12-11T00:55:58.424Z",
+        "last_failure_ts": "2026-12-11T00:55:58.424Z"
+      },
+      "source": "user",
+      "entered_at": "2026-10-30T18:55:00.387Z",
+      "entered_after_checks": 5,
+      "entered_after_payments": 0
+    },
+    {
+      "seller_id": 3233,
+      "domain": "mr-river6.makar52nn2016.workers.dev",
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
@@ -365,79 +437,7 @@
       },
       "dollar_weighted_rate": 0.998631208447399,
       "median_quote_usdc": "0.100000",
-      "last_seen": "2026-12-10T22:03:44.586Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x1524a3cbe09a9a0fd9b2c4124a9d1c52ccd31a52",
-        "0x33ff9d4e08818141b0c88dfac00dee9c7b01b803",
-        "0xcb7a729840872818568ee97b16bf42108cf810a0",
-        "0xf47b7e5912fd4218ac4c992cdc6fae04e1ff512e"
-      ],
-      "bazaar_listing_count": 3,
-      "audit_purchases": 80,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 80,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 61,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 80,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-30T18:55:00.387Z",
-      "first_buy_at": "2026-10-31T00:36:23.409Z",
-      "window": {
-        "size": 50,
-        "calls": 50,
-        "failures": 50,
-        "failure_rate": 1,
-        "wilson_low": 0.9286523998213857,
-        "wilson_high": 1,
-        "by_type": {
-          "non_delivery": 4,
-          "overcharge": 46,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-07T13:23:26.949Z",
-        "last_ts": "2026-12-10T21:52:13.158Z",
-        "last_failure_ts": "2026-12-10T21:52:13.158Z"
-      },
-      "source": "user",
-      "entered_at": "2026-10-30T18:55:00.387Z",
-      "entered_after_checks": 5,
-      "entered_after_payments": 0
-    },
-    {
-      "seller_id": 3233,
-      "domain": "mr-river6.makar52nn2016.workers.dev",
-      "canonical_domain": "makar52nn2016.workers.dev",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 78,
-      "failures": 71,
-      "failure_rate": 0.9102564102564102,
-      "wilson_low": 0.8261527535739357,
-      "wilson_high": 0.9558469917241839,
-      "failures_by_type": {
-        "non_delivery": 15,
-        "overcharge": 56,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0.998603909054646,
-      "median_quote_usdc": "0.100000",
-      "last_seen": "2026-12-10T22:04:24.262Z",
+      "last_seen": "2026-12-11T00:55:55.023Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -455,7 +455,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 61,
+        "buy": 62,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 80,
@@ -476,9 +476,9 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-07T13:24:35.447Z",
-        "last_ts": "2026-12-10T21:52:10.046Z",
-        "last_failure_ts": "2026-12-10T21:52:10.046Z"
+        "first_ts": "2026-11-07T13:24:40.051Z",
+        "last_ts": "2026-12-11T00:55:55.023Z",
+        "last_failure_ts": "2026-12-11T00:55:55.023Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -491,14 +491,14 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 69,
-      "failures": 62,
-      "failure_rate": 0.8985507246376812,
-      "wilson_low": 0.8050811415495178,
-      "wilson_high": 0.9499833621643516,
+      "denominator_calls": 70,
+      "failures": 63,
+      "failure_rate": 0.9,
+      "wilson_low": 0.8076708506230581,
+      "wilson_high": 0.9507106988263228,
       "failures_by_type": {
         "non_delivery": 11,
-        "overcharge": 51,
+        "overcharge": 52,
         "duplicate": 0,
         "wrong_goods": 0
       },
@@ -507,9 +507,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.998545907769007,
+      "dollar_weighted_rate": 0.998575498575498,
       "median_quote_usdc": "0.100000",
-      "last_seen": "2026-12-10T22:03:22.493Z",
+      "last_seen": "2026-12-11T00:56:04.815Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -527,7 +527,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 61,
+        "buy": 62,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 70,
@@ -548,9 +548,9 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-06T13:15:46.301Z",
-        "last_ts": "2026-12-10T21:52:17.146Z",
-        "last_failure_ts": "2026-12-10T21:52:17.146Z"
+        "first_ts": "2026-11-06T13:15:52.489Z",
+        "last_ts": "2026-12-11T00:56:04.815Z",
+        "last_failure_ts": "2026-12-11T00:56:04.815Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -563,14 +563,14 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 64,
-      "failures": 57,
-      "failure_rate": 0.890625,
-      "wilson_low": 0.7910135857782373,
-      "wilson_high": 0.94599886685027,
+      "denominator_calls": 65,
+      "failures": 58,
+      "failure_rate": 0.8923076923076924,
+      "wilson_low": 0.7939868632434961,
+      "wilson_high": 0.946845780758715,
       "failures_by_type": {
         "non_delivery": 11,
-        "overcharge": 46,
+        "overcharge": 47,
         "duplicate": 0,
         "wrong_goods": 0
       },
@@ -579,9 +579,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.998377375985164,
+      "dollar_weighted_rate": 0.998414136837335,
       "median_quote_usdc": "0.100000",
-      "last_seen": "2026-12-10T22:05:21.165Z",
+      "last_seen": "2026-12-11T00:56:12.956Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -599,7 +599,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 57,
+        "buy": 58,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 70,
@@ -620,9 +620,9 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-06T13:16:04.051Z",
-        "last_ts": "2026-12-10T21:52:19.334Z",
-        "last_failure_ts": "2026-12-10T21:52:19.334Z"
+        "first_ts": "2026-11-06T13:16:10.979Z",
+        "last_ts": "2026-12-11T00:56:12.956Z",
+        "last_failure_ts": "2026-12-11T00:56:12.956Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -653,7 +653,7 @@
       },
       "dollar_weighted_rate": 0.994868035190615,
       "median_quote_usdc": "0.010000",
-      "last_seen": "2026-12-10T21:57:40.636Z",
+      "last_seen": "2026-12-11T00:56:23.343Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -706,14 +706,14 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 82,
-      "failures": 66,
-      "failure_rate": 0.8048780487804879,
-      "wilson_low": 0.7062981057659927,
-      "wilson_high": 0.8761710257190793,
+      "denominator_calls": 83,
+      "failures": 67,
+      "failure_rate": 0.8072289156626506,
+      "wilson_low": 0.7095661274982524,
+      "wilson_high": 0.8777109709866101,
       "failures_by_type": {
         "non_delivery": 17,
-        "overcharge": 49,
+        "overcharge": 50,
         "duplicate": 0,
         "wrong_goods": 0
       },
@@ -722,9 +722,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.996543529920069,
+      "dollar_weighted_rate": 0.996616620850074,
       "median_quote_usdc": "0.100000",
-      "last_seen": "2026-12-10T22:01:33.087Z",
+      "last_seen": "2026-12-11T00:56:06.738Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -742,7 +742,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 66,
+        "buy": 67,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 70,
@@ -763,9 +763,9 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-06T13:13:38.837Z",
-        "last_ts": "2026-12-10T21:52:19.294Z",
-        "last_failure_ts": "2026-12-10T21:52:19.294Z"
+        "first_ts": "2026-11-06T13:13:40.497Z",
+        "last_ts": "2026-12-11T00:56:06.738Z",
+        "last_failure_ts": "2026-12-11T00:56:06.738Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -778,14 +778,14 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 69,
-      "failures": 55,
-      "failure_rate": 0.7971014492753623,
-      "wilson_low": 0.687759596598563,
-      "wilson_high": 0.8751066698063215,
+      "denominator_calls": 70,
+      "failures": 56,
+      "failure_rate": 0.8,
+      "wilson_low": 0.6918335540922739,
+      "wilson_high": 0.8769526079947617,
       "failures_by_type": {
         "non_delivery": 41,
-        "overcharge": 14,
+        "overcharge": 15,
         "duplicate": 0,
         "wrong_goods": 0
       },
@@ -794,9 +794,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.990450204638472,
+      "dollar_weighted_rate": 0.991060025542784,
       "median_quote_usdc": "0.010000",
-      "last_seen": "2026-12-10T22:03:11.113Z",
+      "last_seen": "2026-12-11T00:56:20.450Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -813,7 +813,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 59,
+        "buy": 60,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 60,
@@ -829,14 +829,14 @@
         "wilson_low": 0.8378290820312557,
         "wilson_high": 0.9793850298115638,
         "by_type": {
-          "non_delivery": 33,
-          "overcharge": 14,
+          "non_delivery": 32,
+          "overcharge": 15,
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-03T13:37:37.514Z",
-        "last_ts": "2026-12-10T21:52:26.251Z",
-        "last_failure_ts": "2026-12-10T21:52:26.251Z"
+        "first_ts": "2026-11-03T13:38:30.258Z",
+        "last_ts": "2026-12-11T00:56:20.450Z",
+        "last_failure_ts": "2026-12-11T00:56:20.450Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -849,14 +849,14 @@
       "canonical_domain": "makar52nn2016.workers.dev",
       "tier": null,
       "category": "data",
-      "denominator_calls": 68,
-      "failures": 50,
-      "failure_rate": 0.7352941176470589,
-      "wilson_low": 0.6199226591343021,
-      "wilson_high": 0.8255025938922793,
+      "denominator_calls": 69,
+      "failures": 51,
+      "failure_rate": 0.7391304347826086,
+      "wilson_low": 0.624894254534314,
+      "wilson_high": 0.8281444476940075,
       "failures_by_type": {
         "non_delivery": 18,
-        "overcharge": 32,
+        "overcharge": 33,
         "duplicate": 0,
         "wrong_goods": 0
       },
@@ -865,9 +865,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.994468346650276,
-      "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:04:58.775Z",
+      "dollar_weighted_rate": 0.994633273703041,
+      "median_quote_usdc": "0.010000",
+      "last_seen": "2026-12-11T00:56:16.182Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -885,7 +885,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 58,
+        "buy": 59,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 40,
@@ -896,19 +896,19 @@
       "window": {
         "size": 50,
         "calls": 50,
-        "failures": 41,
-        "failure_rate": 0.82,
-        "wilson_low": 0.6920394621161083,
-        "wilson_high": 0.9022980737695785,
+        "failures": 42,
+        "failure_rate": 0.84,
+        "wilson_low": 0.7148578382325514,
+        "wilson_high": 0.916625793645991,
         "by_type": {
           "non_delivery": 9,
-          "overcharge": 32,
+          "overcharge": 33,
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-02T18:52:32.143Z",
-        "last_ts": "2026-12-10T21:52:23.540Z",
-        "last_failure_ts": "2026-12-10T21:52:23.540Z"
+        "first_ts": "2026-11-02T18:54:14.173Z",
+        "last_ts": "2026-12-11T00:56:16.182Z",
+        "last_failure_ts": "2026-12-11T00:56:16.182Z"
       },
       "source": "user",
       "entered_at": "2026-10-30T18:55:00.387Z",
@@ -1261,7 +1261,7 @@
         "0xe1bb76acf3dd35cb171d4b084a6d8f2d2f56f6df",
         "0xefcd28bb1bf3a80c26c7195af15c47ff3b815669"
       ],
-      "bazaar_listing_count": 472,
+      "bazaar_listing_count": 474,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -1434,12 +1434,12 @@
       "domain": "api.vapinetwork.ai",
       "canonical_domain": "vapinetwork.ai",
       "tier": "top",
-      "category": "data",
-      "denominator_calls": 320,
+      "category": "other",
+      "denominator_calls": 321,
       "failures": 148,
-      "failure_rate": 0.4625,
-      "wilson_low": 0.4086396151222221,
-      "wilson_high": 0.5172500468039948,
+      "failure_rate": 0.46105919003115264,
+      "wilson_low": 0.40731000116118843,
+      "wilson_high": 0.5157293790764937,
       "failures_by_type": {
         "non_delivery": 148,
         "overcharge": 0,
@@ -1451,9 +1451,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.504322766570605,
+      "dollar_weighted_rate": 0.50287356321839,
       "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:08:11.943Z",
+      "last_seen": "2026-12-11T00:55:20.997Z",
       "onchain_inflow_30d_usdc": "256554.875829",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -1461,7 +1461,7 @@
         "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
         "0x6b7b3cb62a2d7d232bf5e0d030676bfb4f9ba4e5"
       ],
-      "bazaar_listing_count": 17,
+      "bazaar_listing_count": 18,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -1470,7 +1470,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 324,
+        "buy": 325,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -1481,18 +1481,18 @@
       "window": {
         "size": 50,
         "calls": 50,
-        "failures": 9,
-        "failure_rate": 0.18,
-        "wilson_low": 0.09770192623042152,
-        "wilson_high": 0.30796053788389155,
+        "failures": 8,
+        "failure_rate": 0.16,
+        "wilson_low": 0.08337420635400901,
+        "wilson_high": 0.2851421617674486,
         "by_type": {
-          "non_delivery": 9,
+          "non_delivery": 8,
           "overcharge": 0,
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T19:34:40.086Z",
-        "last_ts": "2026-12-10T21:51:56.188Z",
+        "first_ts": "2026-11-22T01:34:44.806Z",
+        "last_ts": "2026-12-11T00:55:20.997Z",
         "last_failure_ts": "2026-11-24T01:33:22.408Z"
       },
       "source": "discovery"
@@ -1966,13 +1966,13 @@
       "canonical_domain": "slamai.dev",
       "tier": "top",
       "category": "data",
-      "denominator_calls": 378,
-      "failures": 71,
-      "failure_rate": 0.18783068783068782,
-      "wilson_low": 0.15167016928409127,
-      "wilson_high": 0.23027227171897985,
+      "denominator_calls": 379,
+      "failures": 72,
+      "failure_rate": 0.18997361477572558,
+      "wilson_low": 0.15366671977039367,
+      "wilson_high": 0.23250216411513083,
       "failures_by_type": {
-        "non_delivery": 71,
+        "non_delivery": 72,
         "overcharge": 0,
         "duplicate": 0,
         "wrong_goods": 0
@@ -1982,9 +1982,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.152442297369833,
+      "dollar_weighted_rate": 0.154258168184252,
       "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:02:56.628Z",
+      "last_seen": "2026-12-11T00:55:28.551Z",
       "onchain_inflow_30d_usdc": "40682.147019",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -1999,7 +1999,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 379,
+        "buy": 380,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -2020,9 +2020,9 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T13:37:23.750Z",
-        "last_ts": "2026-12-10T13:58:03.188Z",
-        "last_failure_ts": "2026-12-10T13:58:03.188Z"
+        "first_ts": "2026-11-21T13:40:45.703Z",
+        "last_ts": "2026-12-11T00:55:28.551Z",
+        "last_failure_ts": "2026-12-11T00:55:28.551Z"
       },
       "source": "discovery"
     },
@@ -4765,7 +4765,7 @@
       "pay_to_addresses": [
         "0x3574999dd4c96eb73bd6e11d4177010c83e14f5b"
       ],
-      "bazaar_listing_count": 123,
+      "bazaar_listing_count": 130,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -4832,7 +4832,7 @@
         "0x77065d81e18ad403bcd6e9a0616b288e16744121",
         "0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0"
       ],
-      "bazaar_listing_count": 731,
+      "bazaar_listing_count": 733,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -5228,7 +5228,7 @@
       "pay_to_addresses": [
         "0x9fb365e4e9385e2a39febad70368267e6f571d9a"
       ],
-      "bazaar_listing_count": 139,
+      "bazaar_listing_count": 140,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -5336,11 +5336,11 @@
       "canonical_domain": "surplusintelligence.ai",
       "tier": "top",
       "category": "inference",
-      "denominator_calls": 344,
+      "denominator_calls": 345,
       "failures": 4,
-      "failure_rate": 0.011627906976744186,
-      "wilson_low": 0.004530902098683622,
-      "wilson_high": 0.029511787692750938,
+      "failure_rate": 0.011594202898550725,
+      "wilson_low": 0.004517742819555101,
+      "wilson_high": 0.02942735911663827,
       "failures_by_type": {
         "non_delivery": 1,
         "overcharge": 3,
@@ -5352,9 +5352,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.011632104644036,
+      "dollar_weighted_rate": 0.011598383899395,
       "median_quote_usdc": "0.003302",
-      "last_seen": "2026-12-10T21:58:51.975Z",
+      "last_seen": "2026-12-11T00:55:23.869Z",
       "onchain_inflow_30d_usdc": "136235.441000",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -5369,7 +5369,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 348,
+        "buy": 349,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -5390,8 +5390,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T19:35:13.641Z",
-        "last_ts": "2026-12-10T21:51:55.814Z",
+        "first_ts": "2026-11-22T01:35:12.714Z",
+        "last_ts": "2026-12-11T00:55:23.869Z",
         "last_failure_ts": "2026-12-07T00:46:29.639Z"
       },
       "source": "discovery"
@@ -5798,11 +5798,11 @@
       "canonical_domain": "bitrefill.com",
       "tier": "top",
       "category": "data",
-      "denominator_calls": 352,
+      "denominator_calls": 353,
       "failures": 1,
-      "failure_rate": 0.002840909090909091,
-      "wilson_low": 0.0005016663581070375,
-      "wilson_high": 0.015914236666966362,
+      "failure_rate": 0.0028328611898017,
+      "wilson_low": 0.0005002447089995921,
+      "wilson_high": 0.015869654964679226,
       "failures_by_type": {
         "non_delivery": 1,
         "overcharge": 0,
@@ -5814,9 +5814,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.001697792869269,
+      "dollar_weighted_rate": 0.001692047377326,
       "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T21:59:16.472Z",
+      "last_seen": "2026-12-11T00:55:25.745Z",
       "onchain_inflow_30d_usdc": "607445.877402",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -5831,7 +5831,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 559,
+        "buy": 560,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -5852,8 +5852,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T07:31:28.815Z",
-        "last_ts": "2026-12-10T21:51:47.326Z",
+        "first_ts": "2026-11-21T07:32:59.276Z",
+        "last_ts": "2026-12-11T00:55:25.745Z",
         "last_failure_ts": null
       },
       "source": "discovery"
@@ -5864,11 +5864,11 @@
       "canonical_domain": "blockrun.ai",
       "tier": "top",
       "category": "inference",
-      "denominator_calls": 840,
+      "denominator_calls": 841,
       "failures": 2,
-      "failure_rate": 0.002380952380952381,
-      "wilson_low": 0.0006531860304925573,
-      "wilson_high": 0.008639387590732024,
+      "failure_rate": 0.0023781212841854932,
+      "wilson_low": 0.0006524090638528011,
+      "wilson_high": 0.008629165365128626,
       "failures_by_type": {
         "non_delivery": 2,
         "overcharge": 0,
@@ -5880,9 +5880,9 @@
         "last_ts": null,
         "by_type": []
       },
-      "dollar_weighted_rate": 0.00238379022646,
+      "dollar_weighted_rate": 0.002380952380952,
       "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:04:44.936Z",
+      "last_seen": "2026-12-11T00:55:30.695Z",
       "onchain_inflow_30d_usdc": "1537.851773",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -5898,7 +5898,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 842,
+        "buy": 843,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -5919,8 +5919,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-04T00:52:21.528Z",
-        "last_ts": "2026-12-08T06:45:55.380Z",
+        "first_ts": "2026-11-04T00:56:28.173Z",
+        "last_ts": "2026-12-11T00:55:30.695Z",
         "last_failure_ts": null
       },
       "source": "discovery"
@@ -6261,11 +6261,11 @@
       "canonical_domain": "laso.finance",
       "tier": "top",
       "category": "data",
-      "denominator_calls": 312,
+      "denominator_calls": 313,
       "failures": 0,
       "failure_rate": 0,
       "wilson_low": 0,
-      "wilson_high": 0.012162617583208895,
+      "wilson_high": 0.012124230505879581,
       "failures_by_type": {
         "non_delivery": 0,
         "overcharge": 0,
@@ -6279,13 +6279,13 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:07:26.046Z",
+      "last_seen": "2026-12-11T00:55:27.072Z",
       "onchain_inflow_30d_usdc": "34680.733340",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
         "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37"
       ],
-      "bazaar_listing_count": 7,
+      "bazaar_listing_count": 8,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -6294,7 +6294,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 315,
+        "buy": 316,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -6315,8 +6315,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-21T07:34:37.744Z",
-        "last_ts": "2026-12-10T21:51:53.503Z",
+        "first_ts": "2026-11-21T13:37:43.944Z",
+        "last_ts": "2026-12-11T00:55:27.072Z",
         "last_failure_ts": null
       },
       "source": "discovery"
@@ -7952,7 +7952,7 @@
       "pay_to_addresses": [
         "0xf22e558a00d91ee12a1f50c52186fecb8ddff493"
       ],
-      "bazaar_listing_count": 158,
+      "bazaar_listing_count": 160,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -8018,7 +8018,7 @@
       "pay_to_addresses": [
         "0x6c0752c09e7f6fa6526fcdf40e456a159ebb5621"
       ],
-      "bazaar_listing_count": 91,
+      "bazaar_listing_count": 92,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -8220,7 +8220,7 @@
       "pay_to_addresses": [
         "0x2880edfff13100677bf97a3cbdf3bc34771c4e5e"
       ],
-      "bazaar_listing_count": 62,
+      "bazaar_listing_count": 63,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -8394,11 +8394,11 @@
       "canonical_domain": "tradeenergy-api.workers.dev",
       "tier": "tail",
       "category": "data",
-      "denominator_calls": 64,
+      "denominator_calls": 65,
       "failures": 0,
       "failure_rate": 0,
       "wilson_low": 0,
-      "wilson_high": 0.05662406063551054,
+      "wilson_high": 0.05580153215404492,
       "failures_by_type": {
         "non_delivery": 0,
         "overcharge": 0,
@@ -8412,7 +8412,7 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:02:56.006Z",
+      "last_seen": "2026-12-11T00:55:30.705Z",
       "onchain_inflow_30d_usdc": null,
       "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
@@ -8427,7 +8427,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 34,
+        "buy": 35,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 30,
@@ -8448,8 +8448,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-10-25T18:43:19.203Z",
-        "last_ts": "2026-12-07T00:46:49.960Z",
+        "first_ts": "2026-10-25T18:44:06.296Z",
+        "last_ts": "2026-12-11T00:55:30.705Z",
         "last_failure_ts": null
       },
       "source": "discovery"
@@ -9408,7 +9408,7 @@
       "pay_to_addresses": [
         "0x5b32c973596078a967562ca652761404f19be0e9"
       ],
-      "bazaar_listing_count": 93,
+      "bazaar_listing_count": 95,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -10068,7 +10068,7 @@
       "pay_to_addresses": [
         "0x058d0cc5cc97e61e8a9f38d6d6365bce525921b2"
       ],
-      "bazaar_listing_count": 14,
+      "bazaar_listing_count": 17,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -10530,7 +10530,7 @@
       "pay_to_addresses": [
         "0x622efa6ceb83a5b6edbc931332f4db68b7f74f27"
       ],
-      "bazaar_listing_count": 135,
+      "bazaar_listing_count": 136,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -10596,10 +10596,11 @@
       "pay_to_addresses": [
         "0x13a99f7a4b957af19f18b3f30cbb6cffa3d01a83",
         "0x2b44c1f994261876dbf1d434079bfe5da2840796",
+        "0x7ad3cf146a130ba6a1f589bb0fcf6866d7ccf148",
         "0x98fa9c8afb5c56ad27d24843cabebdd55170dbc0",
         "0xf6e3166bf52751813215a0e2bf2f96b6f7ddc228"
       ],
-      "bazaar_listing_count": 13,
+      "bazaar_listing_count": 18,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -11673,13 +11674,14 @@
         "0xa5d64282e8622a2bad0855821c9d1a68c5c36cd4",
         "0xba118ddbc65c385378f8208dd8b2420101dbfbf7",
         "0xdbbc87e7947201eacc9a7521dda4801e99994566",
+        "0xe353562ee5bb9efd1080a6641c14d0a3f9b258e9",
         "0xe4bc17f7f9537dd5933bf33ed52802d89130fe9c",
         "0xeb12bb2f52eed33dba6a00774e48324032fd87c6",
         "0xee39daa7e6b20fc772e9fdca9762b69816738e25",
         "0xf16f0882de08315b438e9f3a2abfb2d2e5d94eca",
         "0xfe257ef6dc89f5b688ac52ef3eb8648c629fa9c4"
       ],
-      "bazaar_listing_count": 135,
+      "bazaar_listing_count": 136,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -14261,7 +14263,7 @@
         "0x2074c40346ae2a90e0e4a391bcee6f16bf5277f5",
         "0x6293ded2684f1a76e26becef87c137d691fbf800"
       ],
-      "bazaar_listing_count": 794,
+      "bazaar_listing_count": 800,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -16722,7 +16724,7 @@
       "pay_to_addresses": [
         "0xd334ab5151c624cada654854e2879903dc4217ed"
       ],
-      "bazaar_listing_count": 382,
+      "bazaar_listing_count": 390,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -18439,7 +18441,7 @@
       "pay_to_addresses": [
         "0x90b0dc893406d6ea63bb077ed59f5e8340f98d84"
       ],
-      "bazaar_listing_count": 370,
+      "bazaar_listing_count": 439,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -18618,7 +18620,7 @@
       "domain": "api-staging.vapinetwork.ai",
       "canonical_domain": "vapinetwork.ai",
       "tier": "tail",
-      "category": "data",
+      "category": "other",
       "denominator_calls": 31,
       "failures": 0,
       "failure_rate": 0,
@@ -18644,7 +18646,7 @@
         "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
         "0x6b7b3cb62a2d7d232bf5e0d030676bfb4f9ba4e5"
       ],
-      "bazaar_listing_count": 4,
+      "bazaar_listing_count": 8,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -23365,7 +23367,7 @@
       "pay_to_addresses": [
         "0xfa1c050f407c5f0da7242086cece8c3045fc1306"
       ],
-      "bazaar_listing_count": 6,
+      "bazaar_listing_count": 15,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -23706,7 +23708,7 @@
       "pay_to_addresses": [
         "0x64eb63904cf9688ac5b3087a72acf9c31a273169"
       ],
-      "bazaar_listing_count": 2,
+      "bazaar_listing_count": 3,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -24242,7 +24244,7 @@
       "pay_to_addresses": [
         "0x2fad61e945c6ed7b64179417058aaa075bff9f49"
       ],
-      "bazaar_listing_count": 1,
+      "bazaar_listing_count": 5,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -24275,75 +24277,6 @@
         "first_ts": "2026-12-09T06:46:27.142Z",
         "last_ts": "2026-12-10T13:55:23.995Z",
         "last_failure_ts": "2026-12-10T00:30:25.217Z"
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 4385,
-      "domain": "blobkeep.kopachelli.workers.dev",
-      "canonical_domain": "kopachelli.workers.dev",
-      "tier": null,
-      "category": "other",
-      "denominator_calls": 5,
-      "failures": 1,
-      "failure_rate": 0.2,
-      "wilson_low": 0.03622410822563066,
-      "wilson_high": 0.6244653729700049,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 1,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0.238095238095238,
-      "median_quote_usdc": "0.005000",
-      "last_seen": "2026-12-10T22:01:30.206Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x347e7ac80551f0274dc8d9b94470f27ab147bea2",
-        "0x741b35a5bf2c43e710628ffa8e5506ddcf48dd8e",
-        "0xceb6cf6bf564c9b924d8ee0734d9a2ae96b7915f"
-      ],
-      "bazaar_listing_count": 2,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-11-25T01:32:51.119Z",
-      "first_buy_at": "2026-11-25T07:27:30.272Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 1,
-        "failure_rate": 0.2,
-        "wilson_low": 0.03622410822563066,
-        "wilson_high": 0.6244653729700049,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 1,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-25T07:27:30.272Z",
-        "last_ts": "2026-11-26T07:24:58.571Z",
-        "last_failure_ts": "2026-11-25T13:23:47.751Z"
       },
       "source": "discovery",
       "low_sample": true
@@ -25863,7 +25796,7 @@
       "pay_to_addresses": [
         "0x40a1f61ec2fc53aa314d574a5b4000265bdec126"
       ],
-      "bazaar_listing_count": 15,
+      "bazaar_listing_count": 45,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -26432,6 +26365,75 @@
         "first_ts": "2026-11-20T07:32:22.395Z",
         "last_ts": "2026-12-05T18:30:36.177Z",
         "last_failure_ts": "2026-12-05T18:30:36.177Z"
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 4385,
+      "domain": "blobkeep.kopachelli.workers.dev",
+      "canonical_domain": "kopachelli.workers.dev",
+      "tier": null,
+      "category": "other",
+      "denominator_calls": 6,
+      "failures": 1,
+      "failure_rate": 0.16666666666666666,
+      "wilson_low": 0.030053369411815023,
+      "wilson_high": 0.5635028250257673,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 1,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0.192307692307692,
+      "median_quote_usdc": "0.005000",
+      "last_seen": "2026-12-11T00:55:48.766Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x347e7ac80551f0274dc8d9b94470f27ab147bea2",
+        "0x741b35a5bf2c43e710628ffa8e5506ddcf48dd8e",
+        "0xceb6cf6bf564c9b924d8ee0734d9a2ae96b7915f"
+      ],
+      "bazaar_listing_count": 2,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-25T01:32:51.119Z",
+      "first_buy_at": "2026-11-25T07:27:30.272Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 1,
+        "failure_rate": 0.16666666666666666,
+        "wilson_low": 0.030053369411815023,
+        "wilson_high": 0.5635028250257673,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 1,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-25T07:27:30.272Z",
+        "last_ts": "2026-12-11T00:55:48.766Z",
+        "last_failure_ts": "2026-11-25T13:23:47.751Z"
       },
       "source": "discovery",
       "low_sample": true
@@ -27606,7 +27608,7 @@
       "pay_to_addresses": [
         "0xd95c1942dce3c8622acdb0436b4bc9e93b3e0765"
       ],
-      "bazaar_listing_count": 23,
+      "bazaar_listing_count": 24,
       "audit_purchases": 19,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -28876,7 +28878,7 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:03:24.844Z",
+      "last_seen": "2026-12-11T00:52:36.257Z",
       "onchain_inflow_30d_usdc": "0.391000",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -28891,7 +28893,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 43,
+        "buy": 44,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -30391,7 +30393,7 @@
       "pay_to_addresses": [
         "0x15459498e1191d8787c83177809bd54022fa18c4"
       ],
-      "bazaar_listing_count": 15,
+      "bazaar_listing_count": 16,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -30965,6 +30967,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 2727,
+      "domain": "finder.kagurazaka.dev",
+      "canonical_domain": "kagurazaka.dev",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 14,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.21531080540298042,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.002000",
+      "last_seen": "2026-12-11T00:55:40.091Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xf1643bd00d3c071d9a0c12a4e7d3a17e6e19f8a5"
+      ],
+      "bazaar_listing_count": 1,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 14,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-30T03:23:29.216Z",
+      "first_buy_at": "2026-10-30T12:35:27.498Z",
+      "window": {
+        "size": 50,
+        "calls": 14,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.21531080540298042,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-10-30T12:35:27.498Z",
+        "last_ts": "2026-12-11T00:55:40.091Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 2821,
       "domain": "hn.genexxis.com",
       "canonical_domain": "genexxis.com",
@@ -31061,7 +31130,7 @@
       "pay_to_addresses": [
         "0x2ecb9e1fcca7a62758c679f11bc3241466d181d8"
       ],
-      "bazaar_listing_count": 157,
+      "bazaar_listing_count": 159,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -31571,6 +31640,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 2001,
+      "domain": "clinic.sapthumbprint.com",
+      "canonical_domain": "sapthumbprint.com",
+      "tier": "tail",
+      "category": "other",
+      "denominator_calls": 13,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.22809537513180025,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.001000",
+      "last_seen": "2026-12-11T00:52:37.153Z",
+      "onchain_inflow_30d_usdc": "0.047000",
+      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
+      "pay_to_addresses": [
+        "0x5b078ab958921613b71bc2a849b092db83f07b46"
+      ],
+      "bazaar_listing_count": 3,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 13,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-10-25T09:12:19.823Z",
+      "window": {
+        "size": 50,
+        "calls": 13,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.22809537513180025,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-10-25T09:12:19.823Z",
+        "last_ts": "2026-12-11T00:52:37.153Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 3533,
       "domain": "commerce-central.halowerk.com",
       "canonical_domain": "halowerk.com",
@@ -31699,73 +31835,6 @@
         },
         "first_ts": "2026-10-25T18:34:49.951Z",
         "last_ts": "2026-11-24T07:14:08.552Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 2727,
-      "domain": "finder.kagurazaka.dev",
-      "canonical_domain": "kagurazaka.dev",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 13,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.22809537513180025,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:08:22.537Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0xf1643bd00d3c071d9a0c12a4e7d3a17e6e19f8a5"
-      ],
-      "bazaar_listing_count": 1,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 13,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-30T03:23:29.216Z",
-      "first_buy_at": "2026-10-30T12:35:27.498Z",
-      "window": {
-        "size": 50,
-        "calls": 13,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.22809537513180025,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-10-30T12:35:27.498Z",
-        "last_ts": "2026-11-17T19:31:26.830Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -32304,73 +32373,6 @@
         },
         "first_ts": "2026-10-31T12:39:28.678Z",
         "last_ts": "2026-11-26T01:30:10.193Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 2001,
-      "domain": "clinic.sapthumbprint.com",
-      "canonical_domain": "sapthumbprint.com",
-      "tier": "tail",
-      "category": "other",
-      "denominator_calls": 12,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.2424940095530979,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T21:59:31.233Z",
-      "onchain_inflow_30d_usdc": "0.047000",
-      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
-      "pay_to_addresses": [
-        "0x5b078ab958921613b71bc2a849b092db83f07b46"
-      ],
-      "bazaar_listing_count": 3,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 12,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-10-25T09:12:19.823Z",
-      "window": {
-        "size": 50,
-        "calls": 12,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.2424940095530979,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-10-25T09:12:19.823Z",
-        "last_ts": "2026-12-10T21:50:09.316Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -33545,7 +33547,7 @@
       "pay_to_addresses": [
         "0x836be278f1739fb4308091cd1852f7971bc19ee2"
       ],
-      "bazaar_listing_count": 854,
+      "bazaar_listing_count": 901,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -42874,7 +42876,7 @@
       "pay_to_addresses": [
         "0x1f6f7a67336f4bc31556475999417def2b311680"
       ],
-      "bazaar_listing_count": 106,
+      "bazaar_listing_count": 107,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -45259,6 +45261,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 3988,
+      "domain": "agent-utils.threads-cron.workers.dev",
+      "canonical_domain": "threads-cron.workers.dev",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 7,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.35433043867586833,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:55:33.981Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xb1d2447110efe7cbb280a7ba0aecb3b85eec7f5d"
+      ],
+      "bazaar_listing_count": 4,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 8,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-17T01:31:52.335Z",
+      "first_buy_at": "2026-11-17T07:12:36.998Z",
+      "window": {
+        "size": 50,
+        "calls": 7,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.35433043867586833,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-17T07:17:15.809Z",
+        "last_ts": "2026-12-11T00:55:33.981Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 2404,
       "domain": "agent.memoryapi.org",
       "canonical_domain": "memoryapi.org",
@@ -45599,7 +45668,7 @@
       "domain": "agentstall.padawanconsulting.com",
       "canonical_domain": "padawanconsulting.com",
       "tier": null,
-      "category": "other",
+      "category": "data",
       "denominator_calls": 7,
       "failures": 0,
       "failure_rate": 0,
@@ -45624,7 +45693,7 @@
       "pay_to_addresses": [
         "0xa5b46001f5faafa9d7bb4efeea6c724d52567a02"
       ],
-      "bazaar_listing_count": 44,
+      "bazaar_listing_count": 45,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -46028,7 +46097,7 @@
         "0x30797b9c2860b182e17223c4db5c4eea45e69c4a",
         "0xe6c34b8e58c8bea609415f4d0c1ce01da48f3a34"
       ],
-      "bazaar_listing_count": 14,
+      "bazaar_listing_count": 15,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -46663,6 +46732,73 @@
         },
         "first_ts": "2026-10-30T12:34:31.670Z",
         "last_ts": "2026-11-16T01:18:31.619Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 585,
+      "domain": "audit.liquidlogicx.com",
+      "canonical_domain": "liquidlogicx.com",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 7,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.35433043867586833,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.001000",
+      "last_seen": "2026-12-11T00:55:52.036Z",
+      "onchain_inflow_30d_usdc": "0.252000",
+      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
+      "pay_to_addresses": [
+        "0x147991a1c25e78f6d9225d2dba61ed93a6158c7b"
+      ],
+      "bazaar_listing_count": 7,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 7,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-11-24T01:31:38.584Z",
+      "window": {
+        "size": 50,
+        "calls": 7,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.35433043867586833,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-24T01:31:38.584Z",
+        "last_ts": "2026-12-11T00:55:52.036Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -51230,6 +51366,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 2612,
+      "domain": "x402-pricegap-poc.vercel.app",
+      "canonical_domain": "x402-pricegap-poc.vercel.app",
+      "tier": "tail",
+      "category": "other",
+      "denominator_calls": 7,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.35433043867586833,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.010000",
+      "last_seen": "2026-12-11T00:55:26.752Z",
+      "onchain_inflow_30d_usdc": "2.230000",
+      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
+      "pay_to_addresses": [
+        "0xd1e9dd6b705312d6b5f9db43ed90490cf0a2c3ba"
+      ],
+      "bazaar_listing_count": 5,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 7,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-11-03T18:50:44.509Z",
+      "window": {
+        "size": 50,
+        "calls": 7,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.35433043867586833,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-03T18:50:44.509Z",
+        "last_ts": "2026-12-11T00:55:26.752Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 3545,
       "domain": "x402-seller.vercel.app",
       "canonical_domain": "x402-seller.vercel.app",
@@ -52641,7 +52844,7 @@
       "domain": "agent-api.lyvelon.workers.dev",
       "canonical_domain": "lyvelon.workers.dev",
       "tier": null,
-      "category": "data",
+      "category": "other",
       "denominator_calls": 6,
       "failures": 0,
       "failure_rate": 0,
@@ -52666,7 +52869,7 @@
       "pay_to_addresses": [
         "0xb6e038906af83007d185e5738f94cb364599e524"
       ],
-      "bazaar_listing_count": 7,
+      "bazaar_listing_count": 16,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -52704,9 +52907,9 @@
       "low_sample": true
     },
     {
-      "seller_id": 3988,
-      "domain": "agent-utils.threads-cron.workers.dev",
-      "canonical_domain": "threads-cron.workers.dev",
+      "seller_id": 1059,
+      "domain": "agentdatafeed.com",
+      "canonical_domain": "agentdatafeed.com",
       "tier": null,
       "category": "data",
       "denominator_calls": 6,
@@ -52726,14 +52929,14 @@
         "by_type": []
       },
       "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.003000",
-      "last_seen": "2026-12-10T22:07:15.564Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
+      "median_quote_usdc": "0.005000",
+      "last_seen": "2026-12-11T00:55:41.684Z",
+      "onchain_inflow_30d_usdc": "0.061000",
+      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
-        "0xb1d2447110efe7cbb280a7ba0aecb3b85eec7f5d"
+        "0x3eda32e2315084dd09c8913694840fe6006557ee"
       ],
-      "bazaar_listing_count": 4,
+      "bazaar_listing_count": 5,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -52742,14 +52945,14 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 7,
+        "buy": 9,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
         "audit_operator": 0
       },
-      "discovered_at": "2026-11-17T01:31:52.335Z",
-      "first_buy_at": "2026-11-17T07:12:36.998Z",
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-10-31T00:34:46.977Z",
       "window": {
         "size": 50,
         "calls": 6,
@@ -52763,8 +52966,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-17T07:17:15.809Z",
-        "last_ts": "2026-11-24T12:22:57.958Z",
+        "first_ts": "2026-10-31T00:34:46.977Z",
+        "last_ts": "2026-12-11T00:55:41.684Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -53447,6 +53650,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 4240,
+      "domain": "api.mcx-ventures.com",
+      "canonical_domain": "mcx-ventures.com",
+      "tier": null,
+      "category": "other",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:55:42.239Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x2c9db263f5da45149820e2888e874196fae67fbf"
+      ],
+      "bazaar_listing_count": 12,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-22T01:43:47.967Z",
+      "first_buy_at": "2026-11-22T07:35:42.412Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-22T07:35:42.412Z",
+        "last_ts": "2026-12-11T00:55:42.239Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 1208,
       "domain": "api.mekler.ai",
       "canonical_domain": "mekler.ai",
@@ -53783,6 +54053,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 4302,
+      "domain": "api.teppi.xyz",
+      "canonical_domain": "teppi.xyz",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:55:43.640Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x2a462db85807f0ff497ddd15f5978317d079a3a1"
+      ],
+      "bazaar_listing_count": 5,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-23T01:47:03.225Z",
+      "first_buy_at": "2026-11-23T07:37:48.635Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-23T07:37:48.635Z",
+        "last_ts": "2026-12-11T00:55:43.640Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 4272,
       "domain": "api.uaisystems.com",
       "canonical_domain": "uaisystems.com",
@@ -54051,9 +54388,9 @@
       "low_sample": true
     },
     {
-      "seller_id": 585,
-      "domain": "audit.liquidlogicx.com",
-      "canonical_domain": "liquidlogicx.com",
+      "seller_id": 1746,
+      "domain": "bitcoind.app",
+      "canonical_domain": "bitcoind.app",
       "tier": null,
       "category": "data",
       "denominator_calls": 6,
@@ -54074,13 +54411,13 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:07:08.790Z",
-      "onchain_inflow_30d_usdc": "0.252000",
+      "last_seen": "2026-12-11T00:55:45.440Z",
+      "onchain_inflow_30d_usdc": "0.004000",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
-        "0x147991a1c25e78f6d9225d2dba61ed93a6158c7b"
+        "0x3130cd1cab59a15dc75931ecb006b6f8c0b4a3fa"
       ],
-      "bazaar_listing_count": 7,
+      "bazaar_listing_count": 1,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -54096,7 +54433,7 @@
         "audit_operator": 0
       },
       "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-11-24T01:31:38.584Z",
+      "first_buy_at": "2026-11-24T07:18:24.753Z",
       "window": {
         "size": 50,
         "calls": 6,
@@ -54110,8 +54447,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-24T01:31:38.584Z",
-        "last_ts": "2026-12-10T00:31:50.764Z",
+        "first_ts": "2026-11-24T07:18:24.753Z",
+        "last_ts": "2026-12-11T00:55:45.440Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -55927,6 +56264,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 5055,
+      "domain": "ip-geo-production.up.railway.app",
+      "canonical_domain": "ip-geo-production.up.railway.app",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.001000",
+      "last_seen": "2026-12-11T00:55:39.067Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x922dac4235b819f3c6778fb206333440b5a045b8"
+      ],
+      "bazaar_listing_count": 1,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-12-05T01:42:56.132Z",
+      "first_buy_at": "2026-12-05T13:26:38.728Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-05T13:26:38.728Z",
+        "last_ts": "2026-12-11T00:55:39.067Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 2113,
       "domain": "ip.halowerk.com",
       "canonical_domain": "halowerk.com",
@@ -56291,7 +56695,7 @@
       "pay_to_addresses": [
         "0x8cb34360d7bb93d4386384d549d69ece30f1ab48"
       ],
-      "bazaar_listing_count": 16,
+      "bazaar_listing_count": 17,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -56628,7 +57032,7 @@
         "0xab62452b4b019bc4402bffcca6c706d16d72a7bf",
         "0xf16f0882de08315b438e9f3a2abfb2d2e5d94eca"
       ],
-      "bazaar_listing_count": 155,
+      "bazaar_listing_count": 156,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -58483,6 +58887,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 3754,
+      "domain": "taiwan-business-day-live.wuryan529.workers.dev",
+      "canonical_domain": "wuryan529.workers.dev",
+      "tier": null,
+      "category": "other",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.005000",
+      "last_seen": "2026-12-11T00:55:51.008Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x73c8bed878b434fb849cc9ecbe918b2561ff1ef7"
+      ],
+      "bazaar_listing_count": 484,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-10T00:38:34.726Z",
+      "first_buy_at": "2026-11-10T12:20:46.104Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-10T12:20:46.104Z",
+        "last_ts": "2026-12-11T00:55:51.008Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 272,
       "domain": "tiktok.palmyr.ai",
       "canonical_domain": "palmyr.ai",
@@ -58611,6 +59082,73 @@
         },
         "first_ts": "2026-11-15T07:12:10.353Z",
         "last_ts": "2026-12-10T00:31:56.310Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 3736,
+      "domain": "toolguard.grindfree.net",
+      "canonical_domain": "grindfree.net",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.002000",
+      "last_seen": "2026-12-11T00:55:37.124Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xe4b5827994b7b3cd38f9830d9ecf58b51b77721b"
+      ],
+      "bazaar_listing_count": 1,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-11-10T00:38:34.726Z",
+      "first_buy_at": "2026-11-10T06:16:03.555Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-10T06:16:03.555Z",
+        "last_ts": "2026-12-11T00:55:37.124Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -59354,6 +59892,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 1086,
+      "domain": "x402-apis.pages.dev",
+      "canonical_domain": "x402-apis.pages.dev",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 6,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.39033429165637346,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.002000",
+      "last_seen": "2026-12-11T00:55:33.441Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x896babcda513322af2218fe7346353846835f978"
+      ],
+      "bazaar_listing_count": 6,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 6,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-11-26T07:29:01.395Z",
+      "window": {
+        "size": 50,
+        "calls": 6,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.39033429165637346,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-11-26T07:29:01.395Z",
+        "last_ts": "2026-12-11T00:55:33.441Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 4547,
       "domain": "x402-paid-api.vercel.app",
       "canonical_domain": "x402-paid-api.vercel.app",
@@ -59444,7 +60049,7 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:01:29.854Z",
+      "last_seen": "2026-12-11T00:55:45.438Z",
       "onchain_inflow_30d_usdc": "2.541000",
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
@@ -59459,7 +60064,7 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 7,
+        "buy": 8,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
@@ -59482,73 +60087,6 @@
         },
         "first_ts": "2026-12-05T01:31:07.230Z",
         "last_ts": "2026-12-08T13:57:38.063Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 2612,
-      "domain": "x402-pricegap-poc.vercel.app",
-      "canonical_domain": "x402-pricegap-poc.vercel.app",
-      "tier": "tail",
-      "category": "other",
-      "denominator_calls": 6,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.39033429165637346,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.010000",
-      "last_seen": "2026-12-10T22:01:36.593Z",
-      "onchain_inflow_30d_usdc": "2.230000",
-      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
-      "pay_to_addresses": [
-        "0xd1e9dd6b705312d6b5f9db43ed90490cf0a2c3ba"
-      ],
-      "bazaar_listing_count": 5,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 6,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-11-03T18:50:44.509Z",
-      "window": {
-        "size": 50,
-        "calls": 6,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.39033429165637346,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-03T18:50:44.509Z",
-        "last_ts": "2026-12-06T13:41:00.987Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -61730,7 +62268,7 @@
       "pay_to_addresses": [
         "0xe511284bc9659341c3e5f6398ee5f8f29d6afe1d"
       ],
-      "bazaar_listing_count": 10,
+      "bazaar_listing_count": 24,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -61762,73 +62300,6 @@
         },
         "first_ts": "2026-12-07T00:45:59.585Z",
         "last_ts": "2026-12-08T06:42:51.457Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 1059,
-      "domain": "agentdatafeed.com",
-      "canonical_domain": "agentdatafeed.com",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.005000",
-      "last_seen": "2026-12-10T22:02:43.174Z",
-      "onchain_inflow_30d_usdc": "0.061000",
-      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
-      "pay_to_addresses": [
-        "0x3eda32e2315084dd09c8913694840fe6006557ee"
-      ],
-      "bazaar_listing_count": 5,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 8,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-10-31T00:34:46.977Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-10-31T00:34:46.977Z",
-        "last_ts": "2026-10-31T18:39:39.207Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -65185,73 +65656,6 @@
       "low_sample": true
     },
     {
-      "seller_id": 4240,
-      "domain": "api.mcx-ventures.com",
-      "canonical_domain": "mcx-ventures.com",
-      "tier": null,
-      "category": "other",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.003000",
-      "last_seen": "2026-12-10T21:58:54.542Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x2c9db263f5da45149820e2888e874196fae67fbf"
-      ],
-      "bazaar_listing_count": 12,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-11-22T01:43:47.967Z",
-      "first_buy_at": "2026-11-22T07:35:42.412Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-22T07:35:42.412Z",
-        "last_ts": "2026-11-22T19:36:30.692Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
       "seller_id": 3970,
       "domain": "api.moneytools.dev",
       "canonical_domain": "moneytools.dev",
@@ -66621,7 +67025,7 @@
       "pay_to_addresses": [
         "0x8fcd9422a8a5f9df641b9cf37663bbfb0b99490c"
       ],
-      "bazaar_listing_count": 13,
+      "bazaar_listing_count": 16,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -66787,73 +67191,6 @@
         },
         "first_ts": "2026-11-18T19:29:11.475Z",
         "last_ts": "2026-11-19T07:30:59.771Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 4302,
-      "domain": "api.teppi.xyz",
-      "canonical_domain": "teppi.xyz",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.003000",
-      "last_seen": "2026-12-10T22:07:12.427Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x2a462db85807f0ff497ddd15f5978317d079a3a1"
-      ],
-      "bazaar_listing_count": 5,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-11-23T01:47:03.225Z",
-      "first_buy_at": "2026-11-23T07:37:48.635Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-23T07:37:48.635Z",
-        "last_ts": "2026-11-24T01:29:09.168Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -67493,7 +67830,7 @@
       "pay_to_addresses": [
         "0x7bfabae4e0103b84298ecf5ee88141219862d745"
       ],
-      "bazaar_listing_count": 90,
+      "bazaar_listing_count": 109,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -68872,9 +69209,9 @@
       "low_sample": true
     },
     {
-      "seller_id": 1746,
-      "domain": "bitcoind.app",
-      "canonical_domain": "bitcoind.app",
+      "seller_id": 5140,
+      "domain": "bitflo.run",
+      "canonical_domain": "bitflo.run",
       "tier": null,
       "category": "data",
       "denominator_calls": 5,
@@ -68895,13 +69232,13 @@
       },
       "dollar_weighted_rate": 0,
       "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:08:19.930Z",
-      "onchain_inflow_30d_usdc": "0.004000",
-      "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
+      "last_seen": "2026-12-11T00:51:56.560Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
       "pay_to_addresses": [
-        "0x3130cd1cab59a15dc75931ecb006b6f8c0b4a3fa"
+        "0x7754dfcebaa2e5c562aa42c67c5a6e7edf5b5b81"
       ],
-      "bazaar_listing_count": 1,
+      "bazaar_listing_count": 42,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -68910,14 +69247,14 @@
       },
       "breadth_purchases": 0,
       "purchases_by_source": {
-        "buy": 5,
+        "buy": 7,
         "breadth": 0,
         "audit_disagreement": 0,
         "audit_demand": 0,
         "audit_operator": 0
       },
-      "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-11-24T07:18:24.753Z",
+      "discovered_at": "2026-12-06T01:42:22.988Z",
+      "first_buy_at": "2026-12-07T00:45:47.380Z",
       "window": {
         "size": 50,
         "calls": 5,
@@ -68931,8 +69268,8 @@
           "duplicate": 0,
           "wrong_goods": 0
         },
-        "first_ts": "2026-11-24T07:18:24.753Z",
-        "last_ts": "2026-11-25T07:21:15.937Z",
+        "first_ts": "2026-12-10T00:30:41.339Z",
+        "last_ts": "2026-12-11T00:51:56.560Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -69335,6 +69672,73 @@
         },
         "first_ts": "2026-11-24T12:21:40.784Z",
         "last_ts": "2026-11-25T13:21:59.857Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 449,
+      "domain": "browser.gedx402.com",
+      "canonical_domain": "gedx402.com",
+      "tier": null,
+      "category": "scraping",
+      "denominator_calls": 5,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.4344824686593928,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:51:59.600Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xb3c2776ce3f99cb3366520c27b4ac5d436942ab6"
+      ],
+      "bazaar_listing_count": 9,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 4,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-12-09T19:55:15.121Z",
+      "window": {
+        "size": 50,
+        "calls": 5,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.4344824686593928,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-09T19:55:15.121Z",
+        "last_ts": "2026-12-11T00:51:59.600Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -72022,6 +72426,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 1220,
+      "domain": "datosuyar.dev",
+      "canonical_domain": "datosuyar.dev",
+      "tier": null,
+      "category": "other",
+      "denominator_calls": 5,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.4344824686593928,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:51:56.547Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xc7e3156fa4c44709f0963a5cb886e4c84bc182e0"
+      ],
+      "bazaar_listing_count": 1,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 5,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-12-09T19:55:15.753Z",
+      "window": {
+        "size": 50,
+        "calls": 5,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.4344824686593928,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-09T19:55:15.753Z",
+        "last_ts": "2026-12-11T00:51:56.547Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 2005,
       "domain": "dice.openverbs.com",
       "canonical_domain": "openverbs.com",
@@ -73659,7 +74130,7 @@
       "pay_to_addresses": [
         "0xa0c780b988c6df213b39346eeb6878970dc0fdf1"
       ],
-      "bazaar_listing_count": 45,
+      "bazaar_listing_count": 46,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -74160,6 +74631,73 @@
         },
         "first_ts": "2026-11-24T07:18:37.762Z",
         "last_ts": "2026-11-25T07:21:43.706Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 1710,
+      "domain": "fx-reference-rates.mick8511.workers.dev",
+      "canonical_domain": "mick8511.workers.dev",
+      "tier": null,
+      "category": "compute",
+      "denominator_calls": 5,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.4344824686593928,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:51:56.563Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x6f762720b8515b7091e6aa69e8361f7b9909233f"
+      ],
+      "bazaar_listing_count": 1,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 5,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-24T01:40:24.478Z",
+      "first_buy_at": "2026-12-10T00:30:59.186Z",
+      "window": {
+        "size": 50,
+        "calls": 5,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.4344824686593928,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-10T00:30:59.186Z",
+        "last_ts": "2026-12-11T00:51:56.563Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -76258,73 +76796,6 @@
       "low_sample": true
     },
     {
-      "seller_id": 5055,
-      "domain": "ip-geo-production.up.railway.app",
-      "canonical_domain": "ip-geo-production.up.railway.app",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.001000",
-      "last_seen": "2026-12-10T22:03:02.716Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x922dac4235b819f3c6778fb206333440b5a045b8"
-      ],
-      "bazaar_listing_count": 1,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-12-05T01:42:56.132Z",
-      "first_buy_at": "2026-12-05T13:26:38.728Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-12-05T13:26:38.728Z",
-        "last_ts": "2026-12-06T13:36:09.955Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
       "seller_id": 2315,
       "domain": "iso.openverbs.com",
       "canonical_domain": "openverbs.com",
@@ -76622,7 +77093,7 @@
       "pay_to_addresses": [
         "0x2880edfff13100677bf97a3cbdf3bc34771c4e5e"
       ],
-      "bazaar_listing_count": 420,
+      "bazaar_listing_count": 421,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -78943,7 +79414,7 @@
       "domain": "monimaker-tools.netlify.app",
       "canonical_domain": "monimaker-tools.netlify.app",
       "tier": null,
-      "category": "other",
+      "category": "data",
       "denominator_calls": 5,
       "failures": 0,
       "failure_rate": 0,
@@ -78968,7 +79439,7 @@
       "pay_to_addresses": [
         "0xe92ccecd82cd37954d1be6f96e98c51fe645013e"
       ],
-      "bazaar_listing_count": 92,
+      "bazaar_listing_count": 101,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -80776,11 +81247,13 @@
       "onchain_inflow_computed_at": "2026-10-24T03:00:45.815Z",
       "pay_to_addresses": [
         "0x1c4d18c39b1f7a3f5987ad2d877d6cfed675d9e0",
+        "0x88e02ad9da1f2de38aad49e5ae2b66169fa103f2",
+        "0x9a3634a19f8dc8a15ccffc4547545ee92faf5d19",
         "0x9af9c9b00d05751afe8f2ff4370434df8feef278",
         "0xa55180bdb7129e51f973a7d2307d7a305ad07dfe",
         "0xb6011c789c6c48952ac142056900d7ce0f15e1eb"
       ],
-      "bazaar_listing_count": 4,
+      "bazaar_listing_count": 6,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -81250,7 +81723,7 @@
       "pay_to_addresses": [
         "0x7d9c21acb6be3f6ea4723c148a32dc327a3ecb5b"
       ],
-      "bazaar_listing_count": 494,
+      "bazaar_listing_count": 499,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -83535,7 +84008,7 @@
       "pay_to_addresses": [
         "0x65a9f1d6e9c7c2e7c1a480d9259cc0651691b006"
       ],
-      "bazaar_listing_count": 62,
+      "bazaar_listing_count": 123,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -85852,6 +86325,73 @@
       "low_sample": true
     },
     {
+      "seller_id": 2737,
+      "domain": "solana-wallet-intel-phi.vercel.app",
+      "canonical_domain": "solana-wallet-intel-phi.vercel.app",
+      "tier": null,
+      "category": "data",
+      "denominator_calls": 5,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.4344824686593928,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:51:56.554Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0xa30f3c68f2f6067ee5b9d5f651426e44ea8adae9"
+      ],
+      "bazaar_listing_count": 12,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 5,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-10-30T03:23:29.216Z",
+      "first_buy_at": "2026-12-09T19:55:26.880Z",
+      "window": {
+        "size": 50,
+        "calls": 5,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.4344824686593928,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-09T19:55:26.880Z",
+        "last_ts": "2026-12-11T00:51:56.554Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
       "seller_id": 2398,
       "domain": "space.halowerk.com",
       "canonical_domain": "halowerk.com",
@@ -86991,73 +87531,6 @@
       "low_sample": true
     },
     {
-      "seller_id": 3754,
-      "domain": "taiwan-business-day-live.wuryan529.workers.dev",
-      "canonical_domain": "wuryan529.workers.dev",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.005000",
-      "last_seen": "2026-12-10T22:00:10.542Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x73c8bed878b434fb849cc9ecbe918b2561ff1ef7"
-      ],
-      "bazaar_listing_count": 437,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-11-10T00:38:34.726Z",
-      "first_buy_at": "2026-11-10T12:20:46.104Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-10T12:20:46.104Z",
-        "last_ts": "2026-11-11T00:18:48.150Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
       "seller_id": 3922,
       "domain": "tax.francestack.fr",
       "canonical_domain": "francestack.fr",
@@ -87661,73 +88134,6 @@
       "low_sample": true
     },
     {
-      "seller_id": 3736,
-      "domain": "toolguard.grindfree.net",
-      "canonical_domain": "grindfree.net",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:02:55.553Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0xe4b5827994b7b3cd38f9830d9ecf58b51b77721b"
-      ],
-      "bazaar_listing_count": 1,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-11-10T00:38:34.726Z",
-      "first_buy_at": "2026-11-10T06:16:03.555Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-10T06:16:03.555Z",
-        "last_ts": "2026-11-10T18:21:11.446Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
       "seller_id": 3905,
       "domain": "toolmill.grokademy.si",
       "canonical_domain": "grokademy.si",
@@ -87891,7 +88297,7 @@
       "pay_to_addresses": [
         "0x0adc7adac7bbaffffbd73505711e42378c4f9f9e"
       ],
-      "bazaar_listing_count": 6,
+      "bazaar_listing_count": 7,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -88092,7 +88498,7 @@
       "pay_to_addresses": [
         "0x4bc1f9e8186c7169a16a97adb4bde74fc81b6bd9"
       ],
-      "bazaar_listing_count": 85,
+      "bazaar_listing_count": 94,
       "audit_purchases": 0,
       "audit_purchases_by_source": {
         "audit_disagreement": 0,
@@ -89072,7 +89478,7 @@
       "domain": "vet402.com",
       "canonical_domain": "vet402.com",
       "tier": null,
-      "category": "other",
+      "category": "data",
       "denominator_calls": 5,
       "failures": 0,
       "failure_rate": 0,
@@ -90404,73 +90810,6 @@
         },
         "first_ts": "2026-12-08T06:44:36.054Z",
         "last_ts": "2026-12-09T12:39:57.744Z",
-        "last_failure_ts": null
-      },
-      "source": "discovery",
-      "low_sample": true
-    },
-    {
-      "seller_id": 1086,
-      "domain": "x402-apis.pages.dev",
-      "canonical_domain": "x402-apis.pages.dev",
-      "tier": null,
-      "category": "data",
-      "denominator_calls": 5,
-      "failures": 0,
-      "failure_rate": 0,
-      "wilson_low": 0,
-      "wilson_high": 0.4344824686593928,
-      "failures_by_type": {
-        "non_delivery": 0,
-        "overcharge": 0,
-        "duplicate": 0,
-        "wrong_goods": 0
-      },
-      "format_mismatch": {
-        "calls": 0,
-        "last_ts": null,
-        "by_type": []
-      },
-      "dollar_weighted_rate": 0,
-      "median_quote_usdc": "0.002000",
-      "last_seen": "2026-12-10T22:07:02.569Z",
-      "onchain_inflow_30d_usdc": null,
-      "onchain_inflow_computed_at": null,
-      "pay_to_addresses": [
-        "0x896babcda513322af2218fe7346353846835f978"
-      ],
-      "bazaar_listing_count": 6,
-      "audit_purchases": 0,
-      "audit_purchases_by_source": {
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "breadth_purchases": 0,
-      "purchases_by_source": {
-        "buy": 5,
-        "breadth": 0,
-        "audit_disagreement": 0,
-        "audit_demand": 0,
-        "audit_operator": 0
-      },
-      "discovered_at": "2026-10-24T01:40:24.478Z",
-      "first_buy_at": "2026-11-26T07:29:01.395Z",
-      "window": {
-        "size": 50,
-        "calls": 5,
-        "failures": 0,
-        "failure_rate": 0,
-        "wilson_low": 0,
-        "wilson_high": 0.4344824686593928,
-        "by_type": {
-          "non_delivery": 0,
-          "overcharge": 0,
-          "duplicate": 0,
-          "wrong_goods": 0
-        },
-        "first_ts": "2026-11-26T07:29:01.395Z",
-        "last_ts": "2026-12-06T18:57:19.763Z",
         "last_failure_ts": null
       },
       "source": "discovery",
@@ -93230,6 +93569,74 @@
         },
         "first_ts": "2026-12-06T07:39:49.603Z",
         "last_ts": "2026-12-09T19:54:27.819Z",
+        "last_failure_ts": null
+      },
+      "source": "discovery",
+      "low_sample": true
+    },
+    {
+      "seller_id": 5132,
+      "domain": "x402.synthexforge.com",
+      "canonical_domain": "synthexforge.com",
+      "tier": null,
+      "category": "other",
+      "denominator_calls": 5,
+      "failures": 0,
+      "failure_rate": 0,
+      "wilson_low": 0,
+      "wilson_high": 0.4344824686593928,
+      "failures_by_type": {
+        "non_delivery": 0,
+        "overcharge": 0,
+        "duplicate": 0,
+        "wrong_goods": 0
+      },
+      "format_mismatch": {
+        "calls": 0,
+        "last_ts": null,
+        "by_type": []
+      },
+      "dollar_weighted_rate": 0,
+      "median_quote_usdc": "0.003000",
+      "last_seen": "2026-12-11T00:52:00.997Z",
+      "onchain_inflow_30d_usdc": null,
+      "onchain_inflow_computed_at": null,
+      "pay_to_addresses": [
+        "0x0c121d7857eaa264a3e7d883d1496658f6e74647",
+        "0xc8ff67fae72596478599eaacfad8656fae1113c8"
+      ],
+      "bazaar_listing_count": 180,
+      "audit_purchases": 0,
+      "audit_purchases_by_source": {
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "breadth_purchases": 0,
+      "purchases_by_source": {
+        "buy": 4,
+        "breadth": 0,
+        "audit_disagreement": 0,
+        "audit_demand": 0,
+        "audit_operator": 0
+      },
+      "discovered_at": "2026-12-06T01:42:22.988Z",
+      "first_buy_at": "2026-12-09T19:55:19.766Z",
+      "window": {
+        "size": 50,
+        "calls": 5,
+        "failures": 0,
+        "failure_rate": 0,
+        "wilson_low": 0,
+        "wilson_high": 0.4344824686593928,
+        "by_type": {
+          "non_delivery": 0,
+          "overcharge": 0,
+          "duplicate": 0,
+          "wrong_goods": 0
+        },
+        "first_ts": "2026-12-09T19:55:19.766Z",
+        "last_ts": "2026-12-11T00:52:00.997Z",
         "last_failure_ts": null
       },
       "source": "discovery",
