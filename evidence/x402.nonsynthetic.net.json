@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-10T22:08:59.212Z",
+  "network": "eip155:8453",
+  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "domain": "x402.nonsynthetic.net",
+  "seller_id": 5137,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-06T13:37:56.789Z",
+    "last_ts": "2026-12-10T21:41:45.940Z",
+    "last_failure_ts": "2026-12-10T21:41:45.940Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-10T21:41:45.940Z",
+      "resource": "https://x402.nonsynthetic.net/api/v1/litmus",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xe2c1c4433c5974153330e1618d084f85a820f0bd843f0f6d7a0a4d4116610996",
+      "basescan_url": "https://basescan.org/tx/0xe2c1c4433c5974153330e1618d084f85a820f0bd843f0f6d7a0a4d4116610996"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
