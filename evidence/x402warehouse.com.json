@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-21T08:31:06.405Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "x402warehouse.com",
+  "seller_id": 5610,
+  "failures_total": 2,
+  "shown": 2,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 2,
+    "failure_rate": 0.4,
+    "wilson_low": 0.11762077314099717,
+    "wilson_high": 0.7692757205908813,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 2,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-19T13:16:34.654Z",
+    "last_ts": "2026-12-20T22:03:24.935Z",
+    "last_failure_ts": "2026-12-20T22:03:24.935Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-20T22:03:24.935Z",
+      "resource": "https://x402warehouse.com/api/v1/commerce/food-recalls-active",
+      "method": "GET",
+      "quote_usdc": "0.050000",
+      "reference_price_usdc": "0.005000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x39bf822aa9cbe52cf6c55a3ff8cb889718c0dfabe6af3feffc26e69898e08bdc",
+      "basescan_url": "https://basescan.org/tx/0x39bf822aa9cbe52cf6c55a3ff8cb889718c0dfabe6af3feffc26e69898e08bdc"
+    },
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-20T05:48:01.530Z",
+      "resource": "https://x402warehouse.com/api/v1/commerce/food-recalls-active",
+      "method": "GET",
+      "quote_usdc": "0.005000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xc0d6b493baa050dcce9456da85ece0379098337781034fa43e7e6db8da8243bf",
+      "basescan_url": "https://basescan.org/tx/0xc0d6b493baa050dcce9456da85ece0379098337781034fa43e7e6db8da8243bf"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

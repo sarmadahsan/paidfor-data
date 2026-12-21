@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-12T01:59:49.499Z",
+  "generated_at": "2026-12-21T08:31:06.405Z",
   "network": "eip155:8453",
-  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "api.xynaptic.io",
   "seller_id": 626,
-  "failures_total": 2,
-  "shown": 2,
+  "failures_total": 3,
+  "shown": 3,
   "window": {
     "size": 50,
-    "calls": 6,
-    "failures": 2,
-    "failure_rate": 0.3333333333333333,
-    "wilson_low": 0.09677141021353453,
-    "wilson_high": 0.7000066870052566,
+    "calls": 7,
+    "failures": 3,
+    "failure_rate": 0.42857142857142855,
+    "wilson_low": 0.15821985399244537,
+    "wilson_high": 0.7495416372469643,
     "by_type": {
       "non_delivery": 2,
-      "overcharge": 0,
+      "overcharge": 1,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-03T18:51:02.785Z",
-    "last_ts": "2026-11-19T13:23:10.867Z",
-    "last_failure_ts": "2026-11-04T07:04:52.164Z"
+    "last_ts": "2026-12-13T04:30:34.119Z",
+    "last_failure_ts": "2026-12-13T04:30:34.119Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-13T04:30:34.119Z",
+      "resource": "https://api.xynaptic.io/v1/crypto-brief",
+      "method": "GET",
+      "quote_usdc": "0.020000",
+      "reference_price_usdc": "0.015000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x882a8ae6c94d73cace7dca2cab8868c78400148aa980071b3ff1b7bb9dffbd67",
+      "basescan_url": "https://basescan.org/tx/0x882a8ae6c94d73cace7dca2cab8868c78400148aa980071b3ff1b7bb9dffbd67"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",

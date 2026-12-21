@@ -1,29 +1,189 @@
 {
-  "generated_at": "2026-12-12T01:59:49.499Z",
+  "generated_at": "2026-12-21T08:31:06.405Z",
   "network": "eip155:8453",
-  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "api.402lounge.com",
   "seller_id": 3626,
-  "failures_total": 10,
-  "shown": 10,
+  "failures_total": 18,
+  "shown": 18,
   "window": {
     "size": 50,
-    "calls": 10,
-    "failures": 10,
-    "failure_rate": 1,
-    "wilson_low": 0.7224671969739421,
-    "wilson_high": 1,
+    "calls": 20,
+    "failures": 18,
+    "failure_rate": 0.9,
+    "wilson_low": 0.6989663528135878,
+    "wilson_high": 0.9721335190383086,
     "by_type": {
-      "non_delivery": 10,
+      "non_delivery": 18,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-06T07:02:31.213Z",
-    "last_ts": "2026-11-24T19:25:10.395Z",
-    "last_failure_ts": "2026-11-24T19:25:10.395Z"
+    "last_ts": "2026-12-16T13:57:42.724Z",
+    "last_failure_ts": "2026-12-16T13:57:42.724Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:57:42.724Z",
+      "resource": "https://api.402lounge.com/v1/signup",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 409,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x0a7603e5f616f563af45c61b2d865562da37a001f529db0318c935cdcc767374",
+      "basescan_url": "https://basescan.org/tx/0x0a7603e5f616f563af45c61b2d865562da37a001f529db0318c935cdcc767374"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:57:31.267Z",
+      "resource": "https://api.402lounge.com/v1/session",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xdd00a0339b2b794a37548b0babd28f7f64ecfb1415ace3842ba7de512fe3e7c9",
+      "basescan_url": "https://basescan.org/tx/0xdd00a0339b2b794a37548b0babd28f7f64ecfb1415ace3842ba7de512fe3e7c9"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:56:42.781Z",
+      "resource": "https://api.402lounge.com/v1/signup",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 409,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x0517630d33b3d56ad08247dd379e97c74290d40da29a2e2ad794e57b0d0bc12e",
+      "basescan_url": "https://basescan.org/tx/0x0517630d33b3d56ad08247dd379e97c74290d40da29a2e2ad794e57b0d0bc12e"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:56:31.146Z",
+      "resource": "https://api.402lounge.com/v1/session",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x495bc9c5cca4b2370436df6774d37cffad42bf70c49e1bd9282476af93edee35",
+      "basescan_url": "https://basescan.org/tx/0x495bc9c5cca4b2370436df6774d37cffad42bf70c49e1bd9282476af93edee35"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:55:42.821Z",
+      "resource": "https://api.402lounge.com/v1/signup",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 409,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xa144541685fd12c5c6c63ead76e8ec6acf97f72ae21783101f7781fa9b40a4a7",
+      "basescan_url": "https://basescan.org/tx/0xa144541685fd12c5c6c63ead76e8ec6acf97f72ae21783101f7781fa9b40a4a7"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:55:31.147Z",
+      "resource": "https://api.402lounge.com/v1/session",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x3db639aa9977a36776347cc15ac4e9b011196c11faa015c287be3ab4e7e854e6",
+      "basescan_url": "https://basescan.org/tx/0x3db639aa9977a36776347cc15ac4e9b011196c11faa015c287be3ab4e7e854e6"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:54:31.364Z",
+      "resource": "https://api.402lounge.com/v1/session",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x2a9ab681b0823c974f9b58dd1c94b42abd44ecc9f77b0ad70e76a75c0cee0901",
+      "basescan_url": "https://basescan.org/tx/0x2a9ab681b0823c974f9b58dd1c94b42abd44ecc9f77b0ad70e76a75c0cee0901"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "audit_demand",
+      "timestamp": "2026-12-16T13:53:31.126Z",
+      "resource": "https://api.402lounge.com/v1/session",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x0dff20eb8457d22267d42525997b36c6bc5465f12fafe169f0efcde6a4c808cc",
+      "basescan_url": "https://basescan.org/tx/0x0dff20eb8457d22267d42525997b36c6bc5465f12fafe169f0efcde6a4c808cc"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",

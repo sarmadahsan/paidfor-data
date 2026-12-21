@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-21T08:31:06.405Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "search.taifoon.dev",
+  "seller_id": 5371,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-12T20:08:44.611Z",
+    "last_ts": "2026-12-13T20:58:55.743Z",
+    "last_failure_ts": "2026-12-13T20:58:55.743Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-13T20:58:55.743Z",
+      "resource": "https://search.taifoon.dev/v1/x402/class/text.summarize",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xb713e6a1ffbb8540346854ad5c69de9b66b2e80f8859bb1112a24fdbcd69ee09",
+      "basescan_url": "https://basescan.org/tx/0xb713e6a1ffbb8540346854ad5c69de9b66b2e80f8859bb1112a24fdbcd69ee09"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

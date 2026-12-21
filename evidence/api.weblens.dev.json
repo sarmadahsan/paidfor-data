@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-21T08:31:06.405Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "api.weblens.dev",
+  "seller_id": 1264,
+  "failures_total": 4,
+  "shown": 4,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 4,
+    "failure_rate": 0.8,
+    "wilson_low": 0.375534627029995,
+    "wilson_high": 0.9637758917743693,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 4,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-11T21:56:58.795Z",
+    "last_ts": "2026-12-12T20:08:14.979Z",
+    "last_failure_ts": "2026-12-12T20:08:14.979Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-12T20:08:14.979Z",
+      "resource": "https://api.weblens.dev/fetch/basic",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.001500",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x0f7b5e92725e1eaa7e74c6f980e5b9a511861bc18dc01e58994eac2e463fe6ce",
+      "basescan_url": "https://basescan.org/tx/0x0f7b5e92725e1eaa7e74c6f980e5b9a511861bc18dc01e58994eac2e463fe6ce"
+    },
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-12T12:36:26.747Z",
+      "resource": "https://api.weblens.dev/fetch/basic",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.001500",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x799126a691130d907428c36412bf383327b66052b0bf5703652b0ba231491279",
+      "basescan_url": "https://basescan.org/tx/0x799126a691130d907428c36412bf383327b66052b0bf5703652b0ba231491279"
+    },
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-12T08:35:03.852Z",
+      "resource": "https://api.weblens.dev/fetch/basic",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.001500",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x1947af633368aeea3de8bd05a708176ff98edac073c91d56f7b565a233c345be",
+      "basescan_url": "https://basescan.org/tx/0x1947af633368aeea3de8bd05a708176ff98edac073c91d56f7b565a233c345be"
+    },
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-12T03:52:18.096Z",
+      "resource": "https://api.weblens.dev/fetch/basic",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.001500",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xad8d0ce3c8c140b736c2e21d836a89c336c5fb5780d6fabf0b9119fae2b65067",
+      "basescan_url": "https://basescan.org/tx/0xad8d0ce3c8c140b736c2e21d836a89c336c5fb5780d6fabf0b9119fae2b65067"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

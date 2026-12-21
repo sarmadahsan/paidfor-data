@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-21T08:31:06.405Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "trezalabs.com",
+  "seller_id": 196,
+  "failures_total": 5,
+  "shown": 5,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 5,
+    "failure_rate": 1,
+    "wilson_low": 0.5655175313406071,
+    "wilson_high": 1,
+    "by_type": {
+      "non_delivery": 5,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-11-02T14:35:10.612Z",
+    "last_ts": "2026-12-14T17:18:30.663Z",
+    "last_failure_ts": "2026-12-14T17:18:30.663Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "breadth",
+      "timestamp": "2026-12-14T17:18:30.663Z",
+      "resource": "https://www.trezalabs.com/api/x402/video",
+      "method": "POST",
+      "quote_usdc": "0.420000",
+      "reference_price_usdc": "0.420000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xc70e5d07fb3f59744ea874dbe5dd241b09d9e64f4fda07fd12c66eb5a822e252",
+      "basescan_url": "https://basescan.org/tx/0xc70e5d07fb3f59744ea874dbe5dd241b09d9e64f4fda07fd12c66eb5a822e252"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "breadth",
+      "timestamp": "2026-12-07T13:55:03.876Z",
+      "resource": "https://www.trezalabs.com/api/x402/video",
+      "method": "POST",
+      "quote_usdc": "0.420000",
+      "reference_price_usdc": "0.420000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "whitespace_only"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xf9550e88b3242117a87287192be6e3e6040d73e34617da3b84093f7c3ec1e7b7",
+      "basescan_url": "https://basescan.org/tx/0xf9550e88b3242117a87287192be6e3e6040d73e34617da3b84093f7c3ec1e7b7"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "breadth",
+      "timestamp": "2026-11-23T13:56:46.271Z",
+      "resource": "https://www.trezalabs.com/api/x402/video",
+      "method": "POST",
+      "quote_usdc": "0.420000",
+      "reference_price_usdc": "0.420000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "whitespace_only"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xa5e45da3595a102ad8b4a22a40a394e44328933525acbb9bdb8ac612ffe20f31",
+      "basescan_url": "https://basescan.org/tx/0xa5e45da3595a102ad8b4a22a40a394e44328933525acbb9bdb8ac612ffe20f31"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "breadth",
+      "timestamp": "2026-11-16T13:39:29.403Z",
+      "resource": "https://www.trezalabs.com/api/x402/video",
+      "method": "POST",
+      "quote_usdc": "0.420000",
+      "reference_price_usdc": "0.420000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "whitespace_only"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0x533402c162fcf0a229c84aeb93b0c66ea4e6bab58ed5930893ac01baf52dbdd2",
+      "basescan_url": "https://basescan.org/tx/0x533402c162fcf0a229c84aeb93b0c66ea4e6bab58ed5930893ac01baf52dbdd2"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "breadth",
+      "timestamp": "2026-11-02T14:35:10.612Z",
+      "resource": "https://www.trezalabs.com/api/x402/video",
+      "method": "POST",
+      "quote_usdc": "0.420000",
+      "reference_price_usdc": "0.420000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "whitespace_only"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xc8a162423028f85f413f1de7931254a1a343a93bedf88a4325846e4bfe9b4a9a",
+      "basescan_url": "https://basescan.org/tx/0xc8a162423028f85f413f1de7931254a1a343a93bedf88a4325846e4bfe9b4a9a"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

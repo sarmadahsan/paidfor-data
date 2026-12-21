@@ -1,29 +1,49 @@
 {
-  "generated_at": "2026-12-12T01:59:49.499Z",
+  "generated_at": "2026-12-21T08:31:06.405Z",
   "network": "eip155:8453",
-  "git_commit": "849a46aed58e24e40558ec24a85ffafb87d1f13a",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "convrgent.ai",
   "seller_id": 860,
-  "failures_total": 7,
-  "shown": 7,
+  "failures_total": 8,
+  "shown": 8,
   "window": {
     "size": 50,
-    "calls": 7,
-    "failures": 7,
+    "calls": 8,
+    "failures": 8,
     "failure_rate": 1,
-    "wilson_low": 0.6456695613241317,
+    "wilson_low": 0.6755924316585924,
     "wilson_high": 1,
     "by_type": {
-      "non_delivery": 7,
+      "non_delivery": 8,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-04T19:01:33.987Z",
-    "last_ts": "2026-11-11T07:08:19.869Z",
-    "last_failure_ts": "2026-11-11T07:08:19.869Z"
+    "last_ts": "2026-12-13T08:00:01.120Z",
+    "last_failure_ts": "2026-12-13T08:00:01.120Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-13T08:00:01.120Z",
+      "resource": "https://convrgent.ai/api/vault/delete",
+      "method": "POST",
+      "quote_usdc": "0.010000",
+      "reference_price_usdc": "0.010000",
+      "reference_source": "bazaar",
+      "http_status": 404,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xccb07b7b7ca2a3189543e2d9c0053f7b7caf79b4e973d50c0af3778c4355dd19",
+      "basescan_url": "https://basescan.org/tx/0xccb07b7b7ca2a3189543e2d9c0053f7b7caf79b4e973d50c0af3778c4355dd19"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
