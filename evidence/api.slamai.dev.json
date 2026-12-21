@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-21T11:15:28.388Z",
+  "generated_at": "2026-12-21T15:59:19.659Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "api.slamai.dev",
   "seller_id": 1684,
-  "failures_total": 91,
+  "failures_total": 92,
   "shown": 25,
   "window": {
     "size": 50,
     "calls": 50,
-    "failures": 31,
-    "failure_rate": 0.62,
-    "wilson_low": 0.4815044682285895,
-    "wilson_high": 0.741372107728543,
+    "failures": 32,
+    "failure_rate": 0.64,
+    "wilson_low": 0.5014101676670928,
+    "wilson_high": 0.7586125042828953,
     "by_type": {
-      "non_delivery": 31,
+      "non_delivery": 32,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-12-06T01:34:44.494Z",
-    "last_ts": "2026-12-20T22:07:24.173Z",
-    "last_failure_ts": "2026-12-19T20:38:45.392Z"
+    "first_ts": "2026-12-06T07:40:06.491Z",
+    "last_ts": "2026-12-21T15:38:04.802Z",
+    "last_failure_ts": "2026-12-21T15:38:04.802Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-21T15:38:04.802Z",
+      "resource": "https://api.slamai.dev/chain/tokens/trending",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x742cdb66bb9d0ed63ebbf21352ded041682ac01fa99f4e710f2ecc1a38d3c51e",
+      "basescan_url": "https://basescan.org/tx/0x742cdb66bb9d0ed63ebbf21352ded041682ac01fa99f4e710f2ecc1a38d3c51e"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
@@ -383,21 +398,6 @@
       "validator_failures": [],
       "settlement_tx_hash": "0x94f66d48057ebf4d2aa71a89a52918f7c417832d1d82436d0e20fe40d6904ece",
       "basescan_url": "https://basescan.org/tx/0x94f66d48057ebf4d2aa71a89a52918f7c417832d1d82436d0e20fe40d6904ece"
-    },
-    {
-      "correction": null,
-      "outcome": "non_delivery",
-      "source": "buy",
-      "timestamp": "2026-12-08T06:45:32.589Z",
-      "resource": "https://api.slamai.dev/chain/tokens/trending",
-      "method": "GET",
-      "quote_usdc": "0.001000",
-      "reference_price_usdc": "0.001000",
-      "reference_source": "bazaar",
-      "http_status": null,
-      "validator_failures": [],
-      "settlement_tx_hash": "0x58d101b520c6c457d32ebde56a9513935810936bb87ed6994502902c4774880b",
-      "basescan_url": "https://basescan.org/tx/0x58d101b520c6c457d32ebde56a9513935810936bb87ed6994502902c4774880b"
     }
   ],
   "corrections_total": 0,
