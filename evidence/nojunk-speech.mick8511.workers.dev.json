@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-22T06:52:07.167Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "nojunk-speech.mick8511.workers.dev",
+  "seller_id": 1903,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-10T00:30:55.932Z",
+    "last_ts": "2026-12-22T06:48:00.907Z",
+    "last_failure_ts": "2026-12-21T20:01:50.143Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-21T20:01:50.143Z",
+      "resource": "https://nojunk-speech.mick8511.workers.dev/translate",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "empty_body"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xe9f5ff055359c8d2bfc99bf119db6cd8fb959afdf3c8cab8097bef8f6223e286",
+      "basescan_url": "https://basescan.org/tx/0xe9f5ff055359c8d2bfc99bf119db6cd8fb959afdf3c8cab8097bef8f6223e286"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
