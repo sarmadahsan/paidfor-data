@@ -1,29 +1,49 @@
 {
-  "generated_at": "2026-12-23T13:17:06.902Z",
+  "generated_at": "2026-12-23T17:20:10.570Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "x402-demo-discovery-endpoint.vercel.app",
   "seller_id": 2637,
-  "failures_total": 22,
-  "shown": 22,
+  "failures_total": 23,
+  "shown": 23,
   "window": {
     "size": 50,
-    "calls": 22,
-    "failures": 22,
+    "calls": 23,
+    "failures": 23,
     "failure_rate": 1,
-    "wilson_low": 0.8513451233948545,
+    "wilson_low": 0.8568833796149266,
     "wilson_high": 1,
     "by_type": {
-      "non_delivery": 22,
+      "non_delivery": 23,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-24T01:30:36.273Z",
-    "last_ts": "2026-12-23T07:00:31.436Z",
-    "last_failure_ts": "2026-12-23T07:00:31.436Z"
+    "last_ts": "2026-12-23T13:26:24.592Z",
+    "last_failure_ts": "2026-12-23T13:26:24.592Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-23T13:26:24.592Z",
+      "resource": "https://x402-demo-discovery-endpoint.vercel.app/protected",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "content_type_mismatch"
+        }
+      ],
+      "settlement_tx_hash": "0x77f5f5ee4ac09948f18c8582211d1af55ce654140d23ae0d4438b7865f351ea9",
+      "basescan_url": "https://basescan.org/tx/0x77f5f5ee4ac09948f18c8582211d1af55ce654140d23ae0d4438b7865f351ea9"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
