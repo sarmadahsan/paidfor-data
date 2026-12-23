@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-23T04:42:30.603Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "civic-property.apikeg.com",
+  "seller_id": 5538,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 0,
+      "overcharge": 1,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-21T20:06:49.892Z",
+    "last_ts": "2026-12-23T04:19:40.703Z",
+    "last_failure_ts": "2026-12-22T06:48:17.513Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-22T06:48:17.513Z",
+      "resource": "https://civic-property.apikeg.com/v1/estimate-property-rent",
+      "method": "POST",
+      "quote_usdc": "0.015000",
+      "reference_price_usdc": "0.003000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x500704ce5e5d9416b08d3e9bb165ad9d07355df60b141b23f841ed3ab5c1b253",
+      "basescan_url": "https://basescan.org/tx/0x500704ce5e5d9416b08d3e9bb165ad9d07355df60b141b23f841ed3ab5c1b253"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
