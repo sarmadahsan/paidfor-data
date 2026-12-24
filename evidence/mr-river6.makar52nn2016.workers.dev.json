@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T09:16:36.327Z",
+  "generated_at": "2026-12-24T12:24:53.479Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "mr-river6.makar52nn2016.workers.dev",
   "seller_id": 3233,
-  "failures_total": 119,
+  "failures_total": 120,
   "shown": 25,
   "window": {
     "size": 50,
@@ -19,11 +19,26 @@
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-12-10T13:58:31.154Z",
-    "last_ts": "2026-12-24T01:05:15.157Z",
-    "last_failure_ts": "2026-12-24T01:05:15.157Z"
+    "first_ts": "2026-12-10T21:52:10.046Z",
+    "last_ts": "2026-12-24T09:22:28.663Z",
+    "last_failure_ts": "2026-12-24T09:22:28.663Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-24T09:22:28.663Z",
+      "resource": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
+      "method": "GET",
+      "quote_usdc": "0.100000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xdfd75d8551241e6e575c5c5f80de6a5769d7ab2e070a59e5c233d0d26d96e519",
+      "basescan_url": "https://basescan.org/tx/0xdfd75d8551241e6e575c5c5f80de6a5769d7ab2e070a59e5c233d0d26d96e519"
+    },
     {
       "correction": null,
       "outcome": "overcharge",
@@ -388,21 +403,6 @@
       ],
       "settlement_tx_hash": "0xd3cd6096f267a5e851f3b1e2be2ab0337c5cabae8dc5bbd53433ae4cc0cd98dd",
       "basescan_url": "https://basescan.org/tx/0xd3cd6096f267a5e851f3b1e2be2ab0337c5cabae8dc5bbd53433ae4cc0cd98dd"
-    },
-    {
-      "correction": null,
-      "outcome": "overcharge",
-      "source": "buy",
-      "timestamp": "2026-12-17T06:07:49.017Z",
-      "resource": "https://mr-river6.makar52nn2016.workers.dev/api/bounties",
-      "method": "GET",
-      "quote_usdc": "0.100000",
-      "reference_price_usdc": "0.001000",
-      "reference_source": "bazaar",
-      "http_status": 200,
-      "validator_failures": [],
-      "settlement_tx_hash": "0x75ee5b962b9faf779f19a5c7c86b69f45d541ac689a500332b987eec44f9efec",
-      "basescan_url": "https://basescan.org/tx/0x75ee5b962b9faf779f19a5c7c86b69f45d541ac689a500332b987eec44f9efec"
     }
   ],
   "corrections_total": 0,
