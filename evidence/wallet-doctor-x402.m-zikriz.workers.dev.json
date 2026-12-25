@@ -1,29 +1,45 @@
 {
-  "generated_at": "2026-12-25T04:51:34.375Z",
+  "generated_at": "2026-12-25T07:36:02.334Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "wallet-doctor-x402.m-zikriz.workers.dev",
   "seller_id": 4238,
-  "failures_total": 0,
-  "shown": 0,
+  "failures_total": 1,
+  "shown": 1,
   "window": {
     "size": 50,
-    "calls": 5,
-    "failures": 0,
-    "failure_rate": 0,
-    "wilson_low": 0,
-    "wilson_high": 0.4344824686593928,
+    "calls": 6,
+    "failures": 1,
+    "failure_rate": 0.16666666666666666,
+    "wilson_low": 0.030053369411815023,
+    "wilson_high": 0.5635028250257673,
     "by_type": {
       "non_delivery": 0,
-      "overcharge": 0,
+      "overcharge": 1,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-11-22T07:35:24.693Z",
-    "last_ts": "2026-11-22T19:36:29.774Z",
-    "last_failure_ts": null
+    "last_ts": "2026-12-25T07:18:26.217Z",
+    "last_failure_ts": "2026-12-25T07:18:26.217Z"
   },
-  "samples": [],
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-25T07:18:26.217Z",
+      "resource": "https://wallet-doctor-x402.m-zikriz.workers.dev/v1/drain_forensics",
+      "method": "GET",
+      "quote_usdc": "0.025000",
+      "reference_price_usdc": "0.002500",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xa6d13ec67383628aefb8d45716a19ae0ed1afccb9dbf4038129620a17482a5d0",
+      "basescan_url": "https://basescan.org/tx/0xa6d13ec67383628aefb8d45716a19ae0ed1afccb9dbf4038129620a17482a5d0"
+    }
+  ],
   "corrections_total": 0,
   "corrections": []
 }
