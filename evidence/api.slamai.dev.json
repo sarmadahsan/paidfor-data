@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T22:19:01.642Z",
+  "generated_at": "2026-12-26T01:00:50.679Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "api.slamai.dev",
   "seller_id": 1684,
-  "failures_total": 98,
+  "failures_total": 99,
   "shown": 25,
   "window": {
     "size": 50,
@@ -19,11 +19,26 @@
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-12-08T06:45:32.589Z",
-    "last_ts": "2026-12-23T21:20:07.403Z",
-    "last_failure_ts": "2026-12-23T21:20:07.403Z"
+    "first_ts": "2026-12-08T13:57:03.552Z",
+    "last_ts": "2026-12-25T22:22:44.675Z",
+    "last_failure_ts": "2026-12-25T22:22:44.675Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-25T22:22:44.675Z",
+      "resource": "https://api.slamai.dev/chain/tokens/trending",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x1709a926dc96c314c7c333cbf8aa285e0970adf4e6258705e2bad80e69424bbd",
+      "basescan_url": "https://basescan.org/tx/0x1709a926dc96c314c7c333cbf8aa285e0970adf4e6258705e2bad80e69424bbd"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
@@ -383,21 +398,6 @@
       "validator_failures": [],
       "settlement_tx_hash": "0xdf2c878dc8e18c2e093385be438c4d2a865e2011bf4f174d51791124a6517a88",
       "basescan_url": "https://basescan.org/tx/0xdf2c878dc8e18c2e093385be438c4d2a865e2011bf4f174d51791124a6517a88"
-    },
-    {
-      "correction": null,
-      "outcome": "non_delivery",
-      "source": "buy",
-      "timestamp": "2026-12-11T14:03:45.955Z",
-      "resource": "https://api.slamai.dev/chain/tokens/trending",
-      "method": "GET",
-      "quote_usdc": "0.001000",
-      "reference_price_usdc": "0.001000",
-      "reference_source": "bazaar",
-      "http_status": null,
-      "validator_failures": [],
-      "settlement_tx_hash": "0x1ba9f125ee910da3c2a1673fdd26211e94d133cf499c3b59610f1aac69b58a07",
-      "basescan_url": "https://basescan.org/tx/0x1ba9f125ee910da3c2a1673fdd26211e94d133cf499c3b59610f1aac69b58a07"
     }
   ],
   "corrections_total": 0,
