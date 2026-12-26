@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-26T13:34:34.274Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "groundmemo-muse.lovekry19950411.workers.dev",
+  "seller_id": 5733,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-24T09:21:01.458Z",
+    "last_ts": "2026-12-26T13:23:03.466Z",
+    "last_failure_ts": "2026-12-26T13:23:03.466Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-26T13:23:03.466Z",
+      "resource": "https://groundmemo-muse.lovekry19950411.workers.dev/api/prediction/check/full",
+      "method": "GET",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "empty_body"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0x9dddf509beb17850ee4572a0429fd1a8f3b2a910b88eaa4bd6f24a5a8babab71",
+      "basescan_url": "https://basescan.org/tx/0x9dddf509beb17850ee4572a0429fd1a8f3b2a910b88eaa4bd6f24a5a8babab71"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

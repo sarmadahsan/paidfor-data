@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:20:03.606Z",
+  "generated_at": "2026-12-26T13:34:34.274Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "note": "Resources users checked or paid through the index that we had never measured, imported from GET /v1/candidates and probed once without paying.",
@@ -559,7 +559,7 @@
     {
       "url": "https://x402-audit-api.mud-decimal-451.workers.dev/api/v1/chain/status",
       "host": "x402-audit-api.mud-decimal-451.workers.dev",
-      "state": "queued",
+      "state": "measuring",
       "quoted_usdc": "0.001000",
       "checks": 5,
       "payments": 0,
@@ -814,19 +814,6 @@
       "last_seen": "2026-11-20T03:52:52.838Z",
       "imported_at": "2026-10-30T03:19:08.187Z",
       "probed_at": "2026-10-30T03:19:15.984Z",
-      "new_seller": true
-    },
-    {
-      "url": "https://api.example.comn/",
-      "host": "api.example.comn",
-      "state": "not_x402",
-      "quoted_usdc": null,
-      "checks": 2,
-      "payments": 0,
-      "first_seen": "2026-11-19T21:51:55.290Z",
-      "last_seen": "2026-12-14T17:51:58.921Z",
-      "imported_at": "2026-11-20T01:32:02.661Z",
-      "probed_at": "2026-11-20T01:32:02.696Z",
       "new_seller": true
     },
     {
@@ -1335,6 +1322,19 @@
       "imported_at": "2026-11-03T07:03:45.254Z",
       "probed_at": "2026-11-03T07:04:22.968Z",
       "new_seller": false
+    },
+    {
+      "url": "https://api.example.comn/",
+      "host": "api.example.comn",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-11-19T21:51:55.290Z",
+      "last_seen": "2026-12-14T17:51:58.921Z",
+      "imported_at": "2026-11-20T01:32:02.661Z",
+      "probed_at": "2026-11-20T01:32:02.696Z",
+      "new_seller": true
     },
     {
       "url": "https://api.geoprimitives.dev/",
@@ -1893,6 +1893,19 @@
       "last_seen": "2026-12-12T13:48:45.070Z",
       "imported_at": "2026-12-12T20:11:35.052Z",
       "probed_at": "2026-12-12T20:11:35.288Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://dispute-forge-x402.fly.dev/",
+      "host": "dispute-forge-x402.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:59.974Z",
+      "last_seen": "2026-12-26T03:05:59.974Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:33:57.498Z",
       "new_seller": true
     },
     {
@@ -2676,6 +2689,84 @@
       "new_seller": true
     },
     {
+      "url": "https://rae-fleet-router.fly.dev/",
+      "host": "rae-fleet-router.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:51.879Z",
+      "last_seen": "2026-12-26T03:05:51.879Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:24.881Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://raen-discovery.vercel.app/",
+      "host": "raen-discovery.vercel.app",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:57.488Z",
+      "last_seen": "2026-12-26T03:05:57.488Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:03.331Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://raen-facilitator.fly.dev/",
+      "host": "raen-facilitator.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:52.876Z",
+      "last_seen": "2026-12-26T03:05:52.876Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:19.706Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://raen-mcp-gateway.fly.dev/",
+      "host": "raen-mcp-gateway.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:49.868Z",
+      "last_seen": "2026-12-26T03:05:49.868Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:29.989Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://raen-portfolio-x402.vercel.app/",
+      "host": "raen-portfolio-x402.vercel.app",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:58.269Z",
+      "last_seen": "2026-12-26T03:05:58.269Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:02.972Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://raen.royalruby.io/",
+      "host": "raen.royalruby.io",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:55.775Z",
+      "last_seen": "2026-12-26T03:05:55.775Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:04.254Z",
+      "new_seller": true
+    },
+    {
       "url": "https://read.lonestaroracle.xyz/",
       "host": "read.lonestaroracle.xyz",
       "state": "not_x402",
@@ -2754,6 +2845,32 @@
       "new_seller": false
     },
     {
+      "url": "https://royal-ruby-x402.fly.dev/",
+      "host": "royal-ruby-x402.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:54.799Z",
+      "last_seen": "2026-12-26T03:05:54.799Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:09.392Z",
+      "new_seller": false
+    },
+    {
+      "url": "https://royalruby.io/",
+      "host": "royalruby.io",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:56.716Z",
+      "last_seen": "2026-12-26T03:05:56.716Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:03.768Z",
+      "new_seller": true
+    },
+    {
       "url": "https://rtt.phoenix-ai.work/",
       "host": "rtt.phoenix-ai.work",
       "state": "not_x402",
@@ -2803,6 +2920,19 @@
       "last_seen": "2026-11-20T03:55:41.215Z",
       "imported_at": "2026-11-20T07:38:21.971Z",
       "probed_at": "2026-11-20T07:38:22.730Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://settlement-collector.fly.dev/",
+      "host": "settlement-collector.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:53.817Z",
+      "last_seen": "2026-12-26T03:05:53.817Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:14.516Z",
       "new_seller": true
     },
     {
@@ -3310,6 +3440,19 @@
       "last_seen": "2026-11-14T21:19:14.971Z",
       "imported_at": "2026-11-02T06:58:03.523Z",
       "probed_at": "2026-11-02T06:58:03.546Z",
+      "new_seller": true
+    },
+    {
+      "url": "https://x402-enterprise.fly.dev/",
+      "host": "x402-enterprise.fly.dev",
+      "state": "not_x402",
+      "quoted_usdc": null,
+      "checks": 1,
+      "payments": 0,
+      "first_seen": "2026-12-26T03:05:59.202Z",
+      "last_seen": "2026-12-26T03:05:59.202Z",
+      "imported_at": "2026-12-26T13:33:52.345Z",
+      "probed_at": "2026-12-26T13:34:02.630Z",
       "new_seller": true
     },
     {
