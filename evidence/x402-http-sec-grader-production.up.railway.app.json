@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-28T11:58:40.847Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "x402-http-sec-grader-production.up.railway.app",
+  "seller_id": 5872,
+  "failures_total": 3,
+  "shown": 3,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 3,
+    "failure_rate": 0.6,
+    "wilson_low": 0.2307242794091186,
+    "wilson_high": 0.8823792268590027,
+    "by_type": {
+      "non_delivery": 3,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-27T10:59:14.050Z",
+    "last_ts": "2026-12-28T08:39:03.718Z",
+    "last_failure_ts": "2026-12-28T00:32:13.925Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-28T00:32:13.925Z",
+      "resource": "https://x402-http-sec-grader-production.up.railway.app/grade-security",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 502,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xd180b9483642100b5a947534768ca5a4eb9f073f916e0e027ec8fca7c3ed8fca",
+      "basescan_url": "https://basescan.org/tx/0xd180b9483642100b5a947534768ca5a4eb9f073f916e0e027ec8fca7c3ed8fca"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-27T19:51:00.104Z",
+      "resource": "https://x402-http-sec-grader-production.up.railway.app/grade-security",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 502,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x76e545725a07d9ca7b3b40f36330b16c04f81351286447272264ca1811d59ec3",
+      "basescan_url": "https://basescan.org/tx/0x76e545725a07d9ca7b3b40f36330b16c04f81351286447272264ca1811d59ec3"
+    },
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-27T10:59:14.050Z",
+      "resource": "https://x402-http-sec-grader-production.up.railway.app/grade-security",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": 502,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0xed4b95da8ec473fa68db6dd5d78f03b74b77a2384d452653621944f5ebab0a27",
+      "basescan_url": "https://basescan.org/tx/0xed4b95da8ec473fa68db6dd5d78f03b74b77a2384d452653621944f5ebab0a27"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
