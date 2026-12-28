@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-28T15:34:58.710Z",
+  "generated_at": "2026-12-28T20:10:22.978Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "api.surplusintelligence.ai",
   "seller_id": 252,
-  "failures_total": 5,
-  "shown": 5,
+  "failures_total": 6,
+  "shown": 6,
   "window": {
     "size": 50,
     "calls": 50,
-    "failures": 1,
-    "failure_rate": 0.02,
-    "wilson_low": 0.003539259232504602,
-    "wilson_high": 0.10495443693896496,
+    "failures": 2,
+    "failure_rate": 0.04,
+    "wilson_low": 0.011038884228173507,
+    "wilson_high": 0.13460090793615148,
     "by_type": {
       "non_delivery": 0,
-      "overcharge": 1,
+      "overcharge": 2,
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-12-12T12:39:10.277Z",
-    "last_ts": "2026-12-28T08:40:31.782Z",
-    "last_failure_ts": "2026-12-27T11:00:30.524Z"
+    "first_ts": "2026-12-12T20:09:27.868Z",
+    "last_ts": "2026-12-28T20:08:25.405Z",
+    "last_failure_ts": "2026-12-28T20:08:25.405Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "overcharge",
+      "source": "buy",
+      "timestamp": "2026-12-28T20:08:25.405Z",
+      "resource": "https://api.surplusintelligence.ai/v1/chat/completions",
+      "method": "POST",
+      "quote_usdc": "0.003304",
+      "reference_price_usdc": "0.003302",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xfc251d1cdf4f6094c291b6f4f0244834ae7eb90f95ed8efdddf2522cd9ae5932",
+      "basescan_url": "https://basescan.org/tx/0xfc251d1cdf4f6094c291b6f4f0244834ae7eb90f95ed8efdddf2522cd9ae5932"
+    },
     {
       "correction": null,
       "outcome": "overcharge",
