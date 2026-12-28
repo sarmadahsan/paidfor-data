@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T20:13:19.236Z",
+  "generated_at": "2026-12-28T00:38:41.557Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "summary": {
-    "overcharges": 1250,
+    "overcharges": 1252,
     "stale_listing": 18,
-    "excluding_stale_listing": 1232,
+    "excluding_stale_listing": 1234,
     "by_reference_read": {
-      "pre_purchase": 8,
+      "pre_purchase": 9,
       "snapshot": 1,
-      "capture_failed": 138,
+      "capture_failed": 139,
       "daily_crawl": 397,
       "unrecorded": 706,
       "corrected": 0,
       "probe_history": 0
     },
     "by_scheme": {
-      "exact": 1250
+      "exact": 1252
     }
   },
   "rows": [
@@ -27187,6 +27187,48 @@
       "correction": null,
       "settlement_tx_hash": "0xb8753e1981567792d4922d04070abaadd452313fd56da705fb7ce17f37c58859",
       "basescan_url": "https://basescan.org/tx/0xb8753e1981567792d4922d04070abaadd452313fd56da705fb7ce17f37c58859"
+    },
+    {
+      "timestamp": "2026-12-28T00:32:11.778Z",
+      "seller": "dicex402.vercel.app",
+      "resource": "https://dicex402.vercel.app/api/dice",
+      "method": "GET",
+      "source": "buy",
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "quote_usdc": "0.050000",
+      "reference_price_usdc": "0.001000",
+      "ratio": 50,
+      "reference_source": "bazaar",
+      "reference_read": "pre_purchase",
+      "reference_as_of": "2026-12-02T02:41:06.442Z",
+      "reference_read_at": "2026-12-28T00:32:10.722Z",
+      "reference_digest": "93ca3966b27eecefbbf94cfbdb146eeae03eb9fe3fe4db51afd6bd0d7f75e0db",
+      "stale_listing": false,
+      "correction": null,
+      "settlement_tx_hash": "0x3e2b295691436e7d1b5232f95511cc11b737a1983f343f7a4378b910cc52b367",
+      "basescan_url": "https://basescan.org/tx/0x3e2b295691436e7d1b5232f95511cc11b737a1983f343f7a4378b910cc52b367"
+    },
+    {
+      "timestamp": "2026-12-28T00:34:08.689Z",
+      "seller": "mr-river9.makar52nn2016.workers.dev",
+      "resource": "https://mr-river9.makar52nn2016.workers.dev/api/bounties",
+      "method": "GET",
+      "source": "buy",
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "quote_usdc": "0.100000",
+      "reference_price_usdc": "0.001000",
+      "ratio": 100,
+      "reference_source": "bazaar",
+      "reference_read": "capture_failed",
+      "reference_as_of": null,
+      "reference_read_at": null,
+      "reference_digest": null,
+      "stale_listing": false,
+      "correction": null,
+      "settlement_tx_hash": "0xa7563e6158bfd0a92f672ae7fdbe0b9a17d8d0adddea08f39b0ab789a5f24f77",
+      "basescan_url": "https://basescan.org/tx/0xa7563e6158bfd0a92f672ae7fdbe0b9a17d8d0adddea08f39b0ab789a5f24f77"
     }
   ]
 }
