@@ -1,29 +1,58 @@
 {
-  "generated_at": "2026-12-28T23:29:16.153Z",
+  "generated_at": "2026-12-29T03:29:16.978Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "ai-video-download.com",
   "seller_id": 5498,
-  "failures_total": 0,
-  "shown": 0,
+  "failures_total": 1,
+  "shown": 1,
   "window": {
     "size": 50,
-    "calls": 47,
-    "failures": 0,
-    "failure_rate": 0,
-    "wilson_low": 0,
-    "wilson_high": 0.07555760526591085,
+    "calls": 48,
+    "failures": 1,
+    "failure_rate": 0.020833333333333332,
+    "wilson_low": 0.003687110936731193,
+    "wilson_high": 0.10899218103056246,
     "by_type": {
-      "non_delivery": 0,
+      "non_delivery": 1,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-12-20T05:49:54.868Z",
-    "last_ts": "2026-12-28T20:08:30.833Z",
-    "last_failure_ts": null
+    "last_ts": "2026-12-29T02:59:58.395Z",
+    "last_failure_ts": "2026-12-29T02:59:58.395Z"
   },
-  "samples": [],
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-29T02:59:58.395Z",
+      "resource": "https://ai-video-download.com/api/x402/read/site-guide",
+      "method": "GET",
+      "quote_usdc": "0.050000",
+      "reference_price_usdc": "0.050000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "empty_body"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xbbff16f9987e1d2ab91d94f2b9ddd64e9120fd7edaf089660c1aa0a40dac853b",
+      "basescan_url": "https://basescan.org/tx/0xbbff16f9987e1d2ab91d94f2b9ddd64e9120fd7edaf089660c1aa0a40dac853b"
+    }
+  ],
   "corrections_total": 0,
   "corrections": []
 }

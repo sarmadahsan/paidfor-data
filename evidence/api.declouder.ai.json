@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-29T03:29:16.978Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "api.declouder.ai",
+  "seller_id": 5960,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-27T19:51:22.412Z",
+    "last_ts": "2026-12-29T02:43:00.805Z",
+    "last_failure_ts": "2026-12-29T02:43:00.805Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-29T02:43:00.805Z",
+      "resource": "https://api.declouder.ai/v1/qr/decode",
+      "method": "POST",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x76ff85240cc87c403dfe679a4db865e8c48be13318ba2beedcc25e9ab652fb66",
+      "basescan_url": "https://basescan.org/tx/0x76ff85240cc87c403dfe679a4db865e8c48be13318ba2beedcc25e9ab652fb66"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

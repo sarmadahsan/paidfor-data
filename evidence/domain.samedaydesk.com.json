@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-29T03:29:16.978Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "domain.samedaydesk.com",
+  "seller_id": 5831,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-28T00:32:34.659Z",
+    "last_ts": "2026-12-29T02:46:09.870Z",
+    "last_failure_ts": "2026-12-29T02:46:09.870Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-29T02:46:09.870Z",
+      "resource": "https://domain.samedaydesk.com/intel",
+      "method": "GET",
+      "quote_usdc": "0.001000",
+      "reference_price_usdc": "0.001000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0xaf124664f3a667e8b5c21e9b8f0f56ca141e3146ca70a2ed74940fc9b7870eb9",
+      "basescan_url": "https://basescan.org/tx/0xaf124664f3a667e8b5c21e9b8f0f56ca141e3146ca70a2ed74940fc9b7870eb9"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}
