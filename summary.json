@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-29T06:15:39.108Z",
+  "generated_at": "2026-12-29T10:18:15.339Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
-  "last_updated": "2026-12-29T06:15:39.108Z",
+  "last_updated": "2026-12-29T10:18:15.339Z",
   "last_buy_run": {
-    "started_at": "2026-12-29T02:40:03.905Z",
-    "finished_at": "2026-12-29T03:09:23.229Z",
+    "started_at": "2026-12-29T10:12:49.388Z",
+    "finished_at": "2026-12-29T10:18:02.595Z",
     "status": "cap_reached",
-    "last_activity": "2026-12-29T03:09:07.737Z",
+    "last_activity": "2026-12-29T10:17:18.270Z",
     "reason": null
   },
   "last_probe_run": {
-    "started_at": "2026-12-29T06:01:12.521Z",
-    "finished_at": "2026-12-29T06:15:20.133Z",
+    "started_at": "2026-12-29T10:02:48.125Z",
+    "finished_at": "2026-12-29T10:17:54.446Z",
     "status": "ok",
-    "last_activity": "2026-12-29T06:15:17.641Z",
+    "last_activity": "2026-12-29T10:17:43.952Z",
     "reason": null
   },
   "study_window": {
     "first_call": "2026-10-24T20:25:34.157Z",
-    "last_call": "2026-12-29T03:09:07.737Z"
+    "last_call": "2026-12-29T10:17:18.270Z"
   },
-  "denominator_paid_calls": 32442,
+  "denominator_paid_calls": 32496,
   "count_weighted": {
-    "failures": 2711,
-    "rate": 0.08356451513470194,
-    "wilson_low": 0.08060227912543558,
-    "wilson_high": 0.08662535976189242
+    "failures": 2720,
+    "rate": 0.08370260955194485,
+    "wilson_low": 0.08074052142993407,
+    "wilson_high": 0.08676310980373911
   },
   "dollar_weighted": {
-    "denominator_usdc": "229.662957",
-    "failed_usdc": "97.267212",
-    "rate": 0.423521552062921,
-    "wilson_low": 0.40779364915356525,
-    "wilson_high": 0.439405968745289,
-    "effective_n": 3750.3,
+    "denominator_usdc": "230.635058",
+    "failed_usdc": "98.068212",
+    "rate": 0.425209475308823,
+    "wilson_low": 0.4094914763349087,
+    "wilson_high": 0.44108014528566586,
+    "effective_n": 3759.9,
     "interval_note": "Kish effective-n approximation"
   },
   "failures_by_type": [
     {
       "outcome": "overcharge",
-      "n": 1214,
-      "share_of_calls": 0.037420627581530114,
-      "share_of_failures": 0.4478052379195869,
-      "usdc": "72.492472",
+      "n": 1222,
+      "share_of_calls": 0.03760462826193993,
+      "share_of_failures": 0.44926470588235295,
+      "usdc": "73.292472",
       "resolved_late": 0
     },
     {
       "outcome": "non_delivery",
-      "n": 1497,
-      "share_of_calls": 0.046143887553171815,
-      "share_of_failures": 0.5521947620804132,
-      "usdc": "24.774740",
+      "n": 1498,
+      "share_of_calls": 0.046097981290004926,
+      "share_of_failures": 0.5507352941176471,
+      "usdc": "24.775740",
       "resolved_late": 1
     },
     {
@@ -71,11 +71,11 @@
       "resolved_late": 0
     }
   ],
-  "sellers_reached": 1983,
-  "resources_reached": 3877,
+  "sellers_reached": 1985,
+  "resources_reached": 3879,
   "sellers_with_min_calls": 354,
-  "usdc_spent": "242.568332",
-  "usdc_signed": "273.960594",
+  "usdc_spent": "243.541433",
+  "usdc_signed": "274.959801",
   "usdc_spent_by_source": [
     {
       "source": "audit_demand",
@@ -97,9 +97,9 @@
     },
     {
       "source": "buy",
-      "paid_calls": 37096,
-      "spent_usdc": "247.506274",
-      "settled_usdc": "221.295157"
+      "paid_calls": 37166,
+      "spent_usdc": "248.505481",
+      "settled_usdc": "222.268258"
     },
     {
       "source": "stress_duplicate",
@@ -115,9 +115,9 @@
     }
   ],
   "outside_denominator": {
-    "our_error": 1885,
+    "our_error": 1891,
     "indeterminate": 151,
-    "not_paid": 4758,
+    "not_paid": 4779,
     "unclassified": 0,
     "unpaid_overcharge": 1,
     "unpaid_overcharge_exposure_usdc": "0.250000"
@@ -127,106 +127,106 @@
   "overcharge_sensitivity": [
     {
       "min_ratio": "1.1",
-      "overcharge_kept": 1168,
+      "overcharge_kept": 1176,
       "overcharge_dropped": 46,
-      "rate": 0.08214660008630788,
-      "wilson_low": 0.07920787298124739,
-      "wilson_high": 0.08518427156032317,
-      "dollar_rate": 0.421648690171658
+      "rate": 0.08228705071393402,
+      "wilson_low": 0.07934838725551172,
+      "wilson_high": 0.08532446093829962,
+      "dollar_rate": 0.423344507321172
     },
     {
       "min_ratio": "2.0",
-      "overcharge_kept": 1087,
+      "overcharge_kept": 1095,
       "overcharge_dropped": 127,
-      "rate": 0.07964983663152703,
-      "wilson_low": 0.07675315137132406,
-      "wilson_high": 0.0826460574744562,
-      "dollar_rate": 0.418527816830295
+      "rate": 0.07979443623830626,
+      "wilson_low": 0.07689766209713622,
+      "wilson_high": 0.08279054639604885,
+      "dollar_rate": 0.420236788112239
     }
   ],
   "by_tier": [
     {
       "tier": "tail",
-      "n": 7336,
+      "n": 7338,
       "failures": 254,
-      "rate": 0.03462377317339149,
-      "wilson_low": 0.03067771027287388,
-      "wilson_high": 0.039056964753650246,
-      "dollar_rate": 0.035955447432557
+      "rate": 0.03461433633142546,
+      "wilson_low": 0.030669332928408656,
+      "wilson_high": 0.03904634559010941,
+      "dollar_rate": 0.035951823649241
     },
     {
       "tier": "top",
-      "n": 6557,
-      "failures": 663,
-      "rate": 0.1011133140155559,
-      "wilson_low": 0.0940481351914093,
-      "wilson_high": 0.10864559963144839,
-      "dollar_rate": 0.062833090619927
+      "n": 6563,
+      "failures": 664,
+      "rate": 0.1011732439433186,
+      "wilson_low": 0.0941092398840726,
+      "wilson_high": 0.10870385789218828,
+      "dollar_rate": 0.062828888782704
     },
     {
       "tier": "unassigned",
-      "n": 18549,
-      "failures": 1794,
-      "rate": 0.09671680414038493,
-      "wilson_low": 0.0925463841920266,
-      "wilson_high": 0.10105422770571978,
-      "dollar_rate": 0.623125079083027
+      "n": 18595,
+      "failures": 1802,
+      "rate": 0.09690777090615757,
+      "wilson_low": 0.09273863021229663,
+      "wilson_high": 0.10124342328590573,
+      "dollar_rate": 0.624510725849809
     }
   ],
   "by_category": [
     {
       "category": "compute",
-      "n": 2444,
+      "n": 2448,
       "failures": 170,
-      "rate": 0.06955810147299508,
-      "wilson_low": 0.06013297785664619,
-      "wilson_high": 0.08033423158364052,
-      "dollar_rate": 0.035557124845787
+      "rate": 0.06944444444444445,
+      "wilson_low": 0.060034263128619265,
+      "wilson_high": 0.08020378433395237,
+      "dollar_rate": 0.035547451105566
     },
     {
       "category": "data",
-      "n": 15760,
-      "failures": 1605,
-      "rate": 0.10184010152284265,
-      "wilson_low": 0.09721492152320224,
-      "wilson_high": 0.1066593350952966,
-      "dollar_rate": 0.64395245831067
+      "n": 15787,
+      "failures": 1614,
+      "rate": 0.10223601697599291,
+      "wilson_low": 0.09760650043623743,
+      "wilson_high": 0.10705906265594352,
+      "dollar_rate": 0.645707551157406
     },
     {
       "category": "inference",
-      "n": 4166,
+      "n": 4169,
       "failures": 210,
-      "rate": 0.050408065290446474,
-      "wilson_low": 0.04416875408808603,
-      "wilson_high": 0.057475748001690335,
-      "dollar_rate": 0.213686869023782
+      "rate": 0.05037179179659391,
+      "wilson_low": 0.04413687326626238,
+      "wilson_high": 0.057434553076622055,
+      "dollar_rate": 0.2134999938547
     },
     {
       "category": "other",
-      "n": 8336,
+      "n": 8352,
       "failures": 712,
-      "rate": 0.0854126679462572,
-      "wilson_low": 0.07960209055380901,
-      "wilson_high": 0.09160517590576542,
-      "dollar_rate": 0.092932106979336
+      "rate": 0.08524904214559387,
+      "wilson_low": 0.0794491312170962,
+      "wilson_high": 0.09143030275824153,
+      "dollar_rate": 0.092836897997152
     },
     {
       "category": "scraping",
-      "n": 1695,
+      "n": 1698,
       "failures": 13,
-      "rate": 0.007669616519174041,
-      "wilson_low": 0.0044876475487178324,
-      "wilson_high": 0.013078122773927166,
-      "dollar_rate": 0.01991722023893
+      "rate": 0.0076560659599528855,
+      "wilson_low": 0.004479709493548006,
+      "wilson_high": 0.013055095952378932,
+      "dollar_rate": 0.019907779581064
     },
     {
       "category": "unassigned",
-      "n": 41,
+      "n": 42,
       "failures": 1,
-      "rate": 0.024390243902439025,
-      "wilson_low": 0.00431853152113585,
-      "wilson_high": 0.12595062178093377,
-      "dollar_rate": 0.03012048192771
+      "rate": 0.023809523809523808,
+      "wilson_low": 0.004215404087799038,
+      "wilson_high": 0.12321201693783072,
+      "dollar_rate": 0.029239766081871
     }
   ],
   "audit_purchases": {
@@ -243,7 +243,7 @@
       "sellers": 2
     }
   },
-  "sellers_below_30": 4426,
+  "sellers_below_30": 4407,
   "sellers_new_7d": 251,
   "sellers_measured_trend": [
     {
