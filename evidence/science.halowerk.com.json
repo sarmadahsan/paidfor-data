@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-30T04:56:26.515Z",
+  "network": "eip155:8453",
+  "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
+  "domain": "science.halowerk.com",
+  "seller_id": 5965,
+  "failures_total": 1,
+  "shown": 1,
+  "window": {
+    "size": 50,
+    "calls": 5,
+    "failures": 1,
+    "failure_rate": 0.2,
+    "wilson_low": 0.03622410822563066,
+    "wilson_high": 0.6244653729700049,
+    "by_type": {
+      "non_delivery": 1,
+      "overcharge": 0,
+      "duplicate": 0,
+      "wrong_goods": 0
+    },
+    "first_ts": "2026-12-28T08:40:10.022Z",
+    "last_ts": "2026-12-30T04:28:51.279Z",
+    "last_failure_ts": "2026-12-30T04:28:51.279Z"
+  },
+  "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-30T04:28:51.279Z",
+      "resource": "https://science.halowerk.com/v1/music-scale-chord-notes",
+      "method": "POST",
+      "quote_usdc": "0.002000",
+      "reference_price_usdc": "0.002000",
+      "reference_source": "bazaar",
+      "http_status": 200,
+      "validator_failures": [
+        {
+          "validator": "content_type",
+          "reason": "body_not_json"
+        },
+        {
+          "validator": "non_empty",
+          "reason": "empty_body"
+        },
+        {
+          "validator": "not_truncated",
+          "reason": "connection_ended_early"
+        }
+      ],
+      "settlement_tx_hash": "0xbda75b4c1ac809225fdbc3253e656f39389eb9c8bb383f202ff3d41bb6eef0d8",
+      "basescan_url": "https://basescan.org/tx/0xbda75b4c1ac809225fdbc3253e656f39389eb9c8bb383f202ff3d41bb6eef0d8"
+    }
+  ],
+  "corrections_total": 0,
+  "corrections": []
+}

@@ -1,29 +1,44 @@
 {
-  "generated_at": "2026-12-30T01:30:48.062Z",
+  "generated_at": "2026-12-30T04:56:26.515Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "ai-video-download.com",
   "seller_id": 5498,
-  "failures_total": 1,
-  "shown": 1,
+  "failures_total": 2,
+  "shown": 2,
   "window": {
     "size": 50,
-    "calls": 49,
-    "failures": 1,
-    "failure_rate": 0.02040816326530612,
-    "wilson_low": 0.003611672549881491,
-    "wilson_high": 0.10693521629394012,
+    "calls": 50,
+    "failures": 2,
+    "failure_rate": 0.04,
+    "wilson_low": 0.011038884228173507,
+    "wilson_high": 0.13460090793615148,
     "by_type": {
-      "non_delivery": 1,
+      "non_delivery": 2,
       "overcharge": 0,
       "duplicate": 0,
       "wrong_goods": 0
     },
     "first_ts": "2026-12-20T05:49:54.868Z",
-    "last_ts": "2026-12-29T10:16:55.137Z",
-    "last_failure_ts": "2026-12-29T02:59:58.395Z"
+    "last_ts": "2026-12-30T04:44:56.642Z",
+    "last_failure_ts": "2026-12-30T04:44:56.642Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2026-12-30T04:44:56.642Z",
+      "resource": "https://ai-video-download.com/api/x402/read/site-guide",
+      "method": "GET",
+      "quote_usdc": "0.050000",
+      "reference_price_usdc": "0.050000",
+      "reference_source": "bazaar",
+      "http_status": null,
+      "validator_failures": [],
+      "settlement_tx_hash": "0x50ab7b1b504543875bc7928d4453631e034634dde963265f38e176799c6eb209",
+      "basescan_url": "https://basescan.org/tx/0x50ab7b1b504543875bc7928d4453631e034634dde963265f38e176799c6eb209"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
