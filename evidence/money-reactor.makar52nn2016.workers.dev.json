@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T01:09:55.701Z",
+  "generated_at": "2027-01-01T04:07:14.143Z",
   "network": "eip155:8453",
   "git_commit": "d4a00af0a10cb40fe72a39c9e7523c9988ed0e97",
   "domain": "money-reactor.makar52nn2016.workers.dev",
   "seller_id": 1566,
-  "failures_total": 276,
+  "failures_total": 277,
   "shown": 25,
   "window": {
     "size": 50,
@@ -19,11 +19,31 @@
       "duplicate": 0,
       "wrong_goods": 0
     },
-    "first_ts": "2026-12-09T06:47:32.270Z",
-    "last_ts": "2026-12-31T22:13:08.442Z",
-    "last_failure_ts": "2026-12-31T22:13:08.442Z"
+    "first_ts": "2026-12-10T08:19:18.485Z",
+    "last_ts": "2027-01-01T03:58:19.843Z",
+    "last_failure_ts": "2027-01-01T03:58:19.843Z"
   },
   "samples": [
+    {
+      "correction": null,
+      "outcome": "non_delivery",
+      "source": "buy",
+      "timestamp": "2027-01-01T03:58:19.843Z",
+      "resource": "https://money-reactor.makar52nn2016.workers.dev/api/ai-sentiment",
+      "method": "GET",
+      "quote_usdc": "0.100000",
+      "reference_price_usdc": "0.050000",
+      "reference_source": "bazaar",
+      "http_status": 400,
+      "validator_failures": [
+        {
+          "validator": "http_status",
+          "reason": "non_2xx_status"
+        }
+      ],
+      "settlement_tx_hash": "0x18c01d393da42cb478c5990e078c9767eec5afbf5c0cec6c863e5968b30bd38c",
+      "basescan_url": "https://basescan.org/tx/0x18c01d393da42cb478c5990e078c9767eec5afbf5c0cec6c863e5968b30bd38c"
+    },
     {
       "correction": null,
       "outcome": "non_delivery",
@@ -498,26 +518,6 @@
       ],
       "settlement_tx_hash": "0xb9f6b34e266230fa19369cf38afbab652178dfd9e012347c26796b2fa8bcc4aa",
       "basescan_url": "https://basescan.org/tx/0xb9f6b34e266230fa19369cf38afbab652178dfd9e012347c26796b2fa8bcc4aa"
-    },
-    {
-      "correction": null,
-      "outcome": "non_delivery",
-      "source": "buy",
-      "timestamp": "2026-12-19T13:17:02.212Z",
-      "resource": "https://money-reactor.makar52nn2016.workers.dev/api/ai-sentiment",
-      "method": "GET",
-      "quote_usdc": "0.100000",
-      "reference_price_usdc": "0.050000",
-      "reference_source": "bazaar",
-      "http_status": 400,
-      "validator_failures": [
-        {
-          "validator": "http_status",
-          "reason": "non_2xx_status"
-        }
-      ],
-      "settlement_tx_hash": "0x9504e2dc754d9f0abc7bebaeafa0eb78838650a40994bda1792a991dbfbb3d1a",
-      "basescan_url": "https://basescan.org/tx/0x9504e2dc754d9f0abc7bebaeafa0eb78838650a40994bda1792a991dbfbb3d1a"
     }
   ],
   "corrections_total": 0,
